@@ -1,0 +1,18 @@
+scan_date,device_id,n_subsamples,varieties,white_ref,gap_days_min,gap_days_max
+2026-07-30,1,2,Indian,NONE,,
+2026-08-01,1,12,"Neelam, Totapuri",white_2026-08-01_device_1_channel_1.csv,0.06,0.10
+2026-08-01,2,10,"Neelam, Totapuri",white_2026-08-01_device_2_channel_2.csv,0.07,0.09
+2026-08-05,1,11,Totapuri,white_2026-08-05_device_1_channel_1.csv,0.00,0.01
+2026-08-06,1,11,Totapuri,white_2026-08-06_device_1_channel_1.csv,0.00,0.01
+2026-08-10,1,30,Totapuri,white_2026-08-10_device_1_channel_1.csv,0.00,0.15
+2026-08-13,2,42,Neelam,white_2026-08-13_device_2_channel_2.csv,0.00,0.10
+2026-09-09,1,10,"Red guava, White guava",white_2026-09-09_device_1_channel_1.csv,0.01,0.03
+2026-09-09,2,18,"Red guava, Thai guava, White",white_2026-09-09_device_2_channel_2.csv,0.01,0.03
+2026-09-10,1,9,"Red guava, Thai guava, White guava",white_2026-09-09_device_1_channel_1.csv,0.83,0.85
+2026-09-24,1,23,"Red guava, White guava",white_2026-09-09_device_1_channel_1.csv,14.86,14.89
+2026-09-24,2,23,"Red guava, White guava",white_2026-09-09_device_2_channel_2.csv,14.84,15.05
+2026-09-25,1,40,"Red guava, White guava",white_2026-09-09_device_1_channel_1.csv,15.86,16.10
+2026-09-25,2,39,"Red guava, White guava",white_2026-09-09_device_2_channel_2.csv,15.86,16.10
+2026-09-26,1,40,"Red guava, White guava",white_2026-09-09_device_1_channel_1.csv,17.00,17.04
+2026-09-26,2,40,"Red guava, White guava",white_2026-09-09_device_2_channel_2.csv,16.99,17.05
+2026-09-28,1,82,"Red guava, White guava",white_2026-09-09_device_1_channel_1.csv,18.83,19.08

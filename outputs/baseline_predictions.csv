@@ -1,0 +1,849 @@
+source_file,fruit,variety,variety_label,fruit_uid,subsample,outer_fold,brix,pred_fruit_mean,pred_variety_mean,subset
+Guava/Indian__fruit_0160__subsample_01.csv,Guava,Indian,Indian,Guava_0160,1,4,6.0000,11.1327,11.1327,all_files
+Guava/Indian__fruit_0160__subsample_02.csv,Guava,Indian,Indian,Guava_0160,2,4,6.5000,11.1327,11.1327,all_files
+Guava/Red_guava__fruit_0003__subsample_01.csv,Guava,Red guava,Red guava,Guava_0003,1,4,8.3000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0003__subsample_02.csv,Guava,Red guava,Red guava,Guava_0003,2,4,8.4000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0004__subsample_01.csv,Guava,Red guava,Red guava,Guava_0004,1,3,8.0000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0004__subsample_02.csv,Guava,Red guava,Red guava,Guava_0004,2,3,8.0000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0005__subsample_01.csv,Guava,Red guava,Red guava,Guava_0005,1,1,9.3000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0005__subsample_02.csv,Guava,Red guava,Red guava,Guava_0005,2,1,9.9000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0009__subsample_01.csv,Guava,Red guava,Red guava,Guava_0009,1,3,12.0000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0009__subsample_02.csv,Guava,Red guava,Red guava,Guava_0009,2,3,11.5000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0010__subsample_01.csv,Guava,Red guava,Red guava,Guava_0010,1,2,9.8000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0010__subsample_02.csv,Guava,Red guava,Red guava,Guava_0010,2,2,9.5000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0011__subsample_01.csv,Guava,Red guava,Red guava,Guava_0011,1,5,9.5000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0011__subsample_02.csv,Guava,Red guava,Red guava,Guava_0011,2,5,10.2000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0012__subsample_01.csv,Guava,Red guava,Red guava,Guava_0012,1,2,7.6000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0012__subsample_02.csv,Guava,Red guava,Red guava,Guava_0012,2,2,7.1000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0012__subsample_03.csv,Guava,Red guava,Red guava,Guava_0012,3,2,7.2000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0013__subsample_01.csv,Guava,Red guava,Red guava,Guava_0013,1,5,8.4000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0013__subsample_02.csv,Guava,Red guava,Red guava,Guava_0013,2,5,8.5000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0027__subsample_01.csv,Guava,Red guava,Red guava,Guava_0027,1,2,9.0000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0027__subsample_02.csv,Guava,Red guava,Red guava,Guava_0027,2,2,8.1000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0028__subsample_01.csv,Guava,Red guava,Red guava,Guava_0028,1,1,9.0000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0028__subsample_02.csv,Guava,Red guava,Red guava,Guava_0028,2,1,8.8000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0029__subsample_01.csv,Guava,Red guava,Red guava,Guava_0029,1,5,11.2000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0029__subsample_02.csv,Guava,Red guava,Red guava,Guava_0029,2,5,11.0000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0030__subsample_01.csv,Guava,Red guava,Red guava,Guava_0030,1,4,9.2000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0030__subsample_02.csv,Guava,Red guava,Red guava,Guava_0030,2,4,8.4000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0031__subsample_01.csv,Guava,Red guava,Red guava,Guava_0031,1,3,9.6000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0031__subsample_02.csv,Guava,Red guava,Red guava,Guava_0031,2,3,10.3000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0032__subsample_01.csv,Guava,Red guava,Red guava,Guava_0032,1,3,10.8000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0032__subsample_02.csv,Guava,Red guava,Red guava,Guava_0032,2,3,10.4000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0033__subsample_01.csv,Guava,Red guava,Red guava,Guava_0033,1,4,11.1000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0033__subsample_02.csv,Guava,Red guava,Red guava,Guava_0033,2,4,9.4000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0034__subsample_01.csv,Guava,Red guava,Red guava,Guava_0034,1,3,8.1000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0034__subsample_02.csv,Guava,Red guava,Red guava,Guava_0034,2,3,8.5000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0037__subsample_01.csv,Guava,Red guava,Red guava,Guava_0037,1,2,11.3000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0037__subsample_02.csv,Guava,Red guava,Red guava,Guava_0037,2,2,11.5000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0040__subsample_01.csv,Guava,Red guava,Red guava,Guava_0040,1,5,7.3000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0040__subsample_02.csv,Guava,Red guava,Red guava,Guava_0040,2,5,12.1000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0041__subsample_01.csv,Guava,Red guava,Red guava,Guava_0041,1,1,9.1000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0041__subsample_02.csv,Guava,Red guava,Red guava,Guava_0041,2,1,10.2000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0042__subsample_01.csv,Guava,Red guava,Red guava,Guava_0042,1,2,10.4000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0042__subsample_02.csv,Guava,Red guava,Red guava,Guava_0042,2,2,10.8000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0043__subsample_01.csv,Guava,Red guava,Red guava,Guava_0043,1,3,9.2000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0043__subsample_02.csv,Guava,Red guava,Red guava,Guava_0043,2,3,9.3000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0044__subsample_01.csv,Guava,Red guava,Red guava,Guava_0044,1,4,9.1000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0044__subsample_02.csv,Guava,Red guava,Red guava,Guava_0044,2,4,8.6000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0045__subsample_01.csv,Guava,Red guava,Red guava,Guava_0045,1,1,11.0000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0045__subsample_02.csv,Guava,Red guava,Red guava,Guava_0045,2,1,10.9000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0046__subsample_01.csv,Guava,Red guava,Red guava,Guava_0046,1,2,10.7000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0046__subsample_02.csv,Guava,Red guava,Red guava,Guava_0046,2,2,10.1000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0047__subsample_01.csv,Guava,Red guava,Red guava,Guava_0047,1,5,9.4000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0047__subsample_02.csv,Guava,Red guava,Red guava,Guava_0047,2,5,9.2000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0048__subsample_01.csv,Guava,Red guava,Red guava,Guava_0048,1,2,10.5000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0048__subsample_02.csv,Guava,Red guava,Red guava,Guava_0048,2,2,10.6000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0049__subsample_01.csv,Guava,Red guava,Red guava,Guava_0049,1,4,9.1000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0049__subsample_02.csv,Guava,Red guava,Red guava,Guava_0049,2,4,8.9000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0088__subsample_01.csv,Guava,Red guava,Red guava,Guava_0088,1,4,9.3000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0088__subsample_02.csv,Guava,Red guava,Red guava,Guava_0088,2,4,9.5000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0089__subsample_01.csv,Guava,Red guava,Red guava,Guava_0089,1,4,8.8000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0089__subsample_02.csv,Guava,Red guava,Red guava,Guava_0089,2,4,7.5000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0090__subsample_01.csv,Guava,Red guava,Red guava,Guava_0090,1,5,9.6000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0090__subsample_02.csv,Guava,Red guava,Red guava,Guava_0090,2,5,9.1000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0091__subsample_01.csv,Guava,Red guava,Red guava,Guava_0091,1,2,8.5000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0091__subsample_02.csv,Guava,Red guava,Red guava,Guava_0091,2,2,8.8000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0092__subsample_01.csv,Guava,Red guava,Red guava,Guava_0092,1,2,10.2000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0092__subsample_02.csv,Guava,Red guava,Red guava,Guava_0092,2,2,10.2000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0093__subsample_01.csv,Guava,Red guava,Red guava,Guava_0093,1,1,7.4000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0093__subsample_02.csv,Guava,Red guava,Red guava,Guava_0093,2,1,8.6000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0094__subsample_01.csv,Guava,Red guava,Red guava,Guava_0094,1,3,9.6000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0094__subsample_02.csv,Guava,Red guava,Red guava,Guava_0094,2,3,9.9000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0095__subsample_01.csv,Guava,Red guava,Red guava,Guava_0095,1,3,7.4000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0095__subsample_02.csv,Guava,Red guava,Red guava,Guava_0095,2,3,7.8000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0096__subsample_01.csv,Guava,Red guava,Red guava,Guava_0096,1,5,9.8000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0096__subsample_02.csv,Guava,Red guava,Red guava,Guava_0096,2,5,9.5000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0097__subsample_01.csv,Guava,Red guava,Red guava,Guava_0097,1,4,7.7000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0097__subsample_02.csv,Guava,Red guava,Red guava,Guava_0097,2,4,8.0000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0098__subsample_01.csv,Guava,Red guava,Red guava,Guava_0098,1,4,10.1000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0098__subsample_02.csv,Guava,Red guava,Red guava,Guava_0098,2,4,9.8000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0099__subsample_01.csv,Guava,Red guava,Red guava,Guava_0099,1,2,10.3000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0099__subsample_02.csv,Guava,Red guava,Red guava,Guava_0099,2,2,10.3000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0100__subsample_01.csv,Guava,Red guava,Red guava,Guava_0100,1,5,11.0000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0100__subsample_02.csv,Guava,Red guava,Red guava,Guava_0100,2,5,10.7000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0103__subsample_01.csv,Guava,Red guava,Red guava,Guava_0103,1,1,8.3000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0103__subsample_02.csv,Guava,Red guava,Red guava,Guava_0103,2,1,8.4000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0104__subsample_01.csv,Guava,Red guava,Red guava,Guava_0104,1,2,8.0000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0104__subsample_02.csv,Guava,Red guava,Red guava,Guava_0104,2,2,8.0000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0105__subsample_01.csv,Guava,Red guava,Red guava,Guava_0105,1,4,9.3000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0105__subsample_02.csv,Guava,Red guava,Red guava,Guava_0105,2,4,9.9000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0109__subsample_01.csv,Guava,Red guava,Red guava,Guava_0109,1,4,12.0000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0109__subsample_02.csv,Guava,Red guava,Red guava,Guava_0109,2,4,11.5000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0110__subsample_01.csv,Guava,Red guava,Red guava,Guava_0110,1,3,9.8000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0110__subsample_02.csv,Guava,Red guava,Red guava,Guava_0110,2,3,9.5000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0111__subsample_01.csv,Guava,Red guava,Red guava,Guava_0111,1,4,9.5000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0111__subsample_02.csv,Guava,Red guava,Red guava,Guava_0111,2,4,10.2000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0112__subsample_01.csv,Guava,Red guava,Red guava,Guava_0112,1,2,7.6000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0112__subsample_02.csv,Guava,Red guava,Red guava,Guava_0112,2,2,7.1000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0112__subsample_03.csv,Guava,Red guava,Red guava,Guava_0112,3,2,7.2000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0113__subsample_01.csv,Guava,Red guava,Red guava,Guava_0113,1,3,8.4000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0113__subsample_02.csv,Guava,Red guava,Red guava,Guava_0113,2,3,8.5000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0127__subsample_01.csv,Guava,Red guava,Red guava,Guava_0127,1,1,9.0000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0127__subsample_02.csv,Guava,Red guava,Red guava,Guava_0127,2,1,8.1000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0128__subsample_01.csv,Guava,Red guava,Red guava,Guava_0128,1,4,9.0000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0128__subsample_02.csv,Guava,Red guava,Red guava,Guava_0128,2,4,8.1000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0129__subsample_01.csv,Guava,Red guava,Red guava,Guava_0129,1,2,11.2000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0129__subsample_02.csv,Guava,Red guava,Red guava,Guava_0129,2,2,11.0000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0130__subsample_01.csv,Guava,Red guava,Red guava,Guava_0130,1,5,9.2000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0130__subsample_02.csv,Guava,Red guava,Red guava,Guava_0130,2,5,8.4000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0131__subsample_01.csv,Guava,Red guava,Red guava,Guava_0131,1,3,9.6000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0131__subsample_02.csv,Guava,Red guava,Red guava,Guava_0131,2,3,10.3000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0132__subsample_01.csv,Guava,Red guava,Red guava,Guava_0132,1,5,10.8000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0132__subsample_02.csv,Guava,Red guava,Red guava,Guava_0132,2,5,10.4000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0133__subsample_01.csv,Guava,Red guava,Red guava,Guava_0133,1,1,11.1000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0133__subsample_02.csv,Guava,Red guava,Red guava,Guava_0133,2,1,9.4000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0134__subsample_01.csv,Guava,Red guava,Red guava,Guava_0134,1,5,8.1000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0134__subsample_02.csv,Guava,Red guava,Red guava,Guava_0134,2,5,8.5000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0137__subsample_01.csv,Guava,Red guava,Red guava,Guava_0137,1,5,11.3000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0137__subsample_02.csv,Guava,Red guava,Red guava,Guava_0137,2,5,11.5000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0140__subsample_01.csv,Guava,Red guava,Red guava,Guava_0140,1,1,7.3000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0140__subsample_02.csv,Guava,Red guava,Red guava,Guava_0140,2,1,12.1000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0141__subsample_01.csv,Guava,Red guava,Red guava,Guava_0141,1,1,9.1000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0141__subsample_02.csv,Guava,Red guava,Red guava,Guava_0141,2,1,10.2000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0142__subsample_01.csv,Guava,Red guava,Red guava,Guava_0142,1,1,10.4000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0142__subsample_02.csv,Guava,Red guava,Red guava,Guava_0142,2,1,10.8000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0143__subsample_01.csv,Guava,Red guava,Red guava,Guava_0143,1,1,9.2000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0143__subsample_02.csv,Guava,Red guava,Red guava,Guava_0143,2,1,9.3000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0144__subsample_01.csv,Guava,Red guava,Red guava,Guava_0144,1,2,9.1000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0144__subsample_02.csv,Guava,Red guava,Red guava,Guava_0144,2,2,8.6000,10.9842,9.5208,all_files
+Guava/Red_guava__fruit_0145__subsample_01.csv,Guava,Red guava,Red guava,Guava_0145,1,5,11.0000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0145__subsample_02.csv,Guava,Red guava,Red guava,Guava_0145,2,5,10.9000,11.0276,9.3900,all_files
+Guava/Red_guava__fruit_0146__subsample_01.csv,Guava,Red guava,Red guava,Guava_0146,1,3,10.7000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0146__subsample_02.csv,Guava,Red guava,Red guava,Guava_0146,2,3,10.1000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0147__subsample_01.csv,Guava,Red guava,Red guava,Guava_0147,1,1,9.4000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0147__subsample_02.csv,Guava,Red guava,Red guava,Guava_0147,2,1,9.2000,11.0299,9.4909,all_files
+Guava/Red_guava__fruit_0148__subsample_01.csv,Guava,Red guava,Red guava,Guava_0148,1,4,10.5000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0148__subsample_02.csv,Guava,Red guava,Red guava,Guava_0148,2,4,10.6000,11.1327,9.5157,all_files
+Guava/Red_guava__fruit_0149__subsample_01.csv,Guava,Red guava,Red guava,Guava_0149,1,3,9.1000,11.0285,9.4927,all_files
+Guava/Red_guava__fruit_0149__subsample_02.csv,Guava,Red guava,Red guava,Guava_0149,2,3,8.9000,11.0285,9.4927,all_files
+Guava/Thai_guava__fruit_0001__subsample_01.csv,Guava,Thai guava,Thai guava,Guava_0001,1,2,9.3000,10.9842,7.7875,all_files
+Guava/Thai_guava__fruit_0001__subsample_02.csv,Guava,Thai guava,Thai guava,Guava_0001,2,2,8.4000,10.9842,7.7875,all_files
+Guava/Thai_guava__fruit_0001__subsample_03.csv,Guava,Thai guava,Thai guava,Guava_0001,3,2,9.0000,10.9842,7.7875,all_files
+Guava/Thai_guava__fruit_0002__subsample_01.csv,Guava,Thai guava,Thai guava,Guava_0002,1,5,6.9000,11.0276,8.3750,all_files
+Guava/Thai_guava__fruit_0002__subsample_02.csv,Guava,Thai guava,Thai guava,Guava_0002,2,5,7.5000,11.0276,8.3750,all_files
+Guava/Thai_guava__fruit_0002__subsample_03.csv,Guava,Thai guava,Thai guava,Guava_0002,3,5,7.6000,11.0276,8.3750,all_files
+Guava/Thai_guava__fruit_0101__subsample_01.csv,Guava,Thai guava,Thai guava,Guava_0101,1,1,9.3000,11.0299,7.8556,all_files
+Guava/Thai_guava__fruit_0101__subsample_03.csv,Guava,Thai guava,Thai guava,Guava_0101,3,1,9.0000,11.0299,7.8556,all_files
+Guava/Thai_guava__fruit_0102__subsample_01.csv,Guava,Thai guava,Thai guava,Guava_0102,1,3,6.9000,11.0285,8.3750,all_files
+Guava/Thai_guava__fruit_0102__subsample_02.csv,Guava,Thai guava,Thai guava,Guava_0102,2,3,7.5000,11.0285,8.3750,all_files
+Guava/Thai_guava__fruit_0102__subsample_03.csv,Guava,Thai guava,Thai guava,Guava_0102,3,3,7.6000,11.0285,8.3750,all_files
+Guava/White__fruit_0106__subsample_01.csv,Guava,White guava,White,Guava_0106,1,1,10.1000,11.0299,12.5114,all_files
+Guava/White__fruit_0106__subsample_02.csv,Guava,White guava,White,Guava_0106,2,1,11.4000,11.0299,12.5114,all_files
+Guava/White__fruit_0106__subsample_03.csv,Guava,White guava,White,Guava_0106,3,1,10.1000,11.0299,12.5114,all_files
+Guava/White__fruit_0107__subsample_01.csv,Guava,White guava,White,Guava_0107,1,5,11.4000,11.0276,12.5234,all_files
+Guava/White__fruit_0107__subsample_02.csv,Guava,White guava,White,Guava_0107,2,5,10.9000,11.0276,12.5234,all_files
+Guava/White__fruit_0108__subsample_01.csv,Guava,White guava,White,Guava_0108,1,3,10.5000,11.0285,12.4550,all_files
+Guava/White__fruit_0108__subsample_02.csv,Guava,White guava,White,Guava_0108,2,3,10.3000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0006__subsample_01.csv,Guava,White guava,White guava,Guava_0006,1,3,10.1000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0006__subsample_02.csv,Guava,White guava,White guava,Guava_0006,2,3,11.4000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0006__subsample_03.csv,Guava,White guava,White guava,Guava_0006,3,3,10.1000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0007__subsample_01.csv,Guava,White guava,White guava,Guava_0007,1,5,11.4000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0007__subsample_02.csv,Guava,White guava,White guava,Guava_0007,2,5,10.9000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0008__subsample_01.csv,Guava,White guava,White guava,Guava_0008,1,5,10.5000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0008__subsample_02.csv,Guava,White guava,White guava,Guava_0008,2,5,10.3000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0014__subsample_01.csv,Guava,White guava,White guava,Guava_0014,1,2,13.2000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0014__subsample_02.csv,Guava,White guava,White guava,Guava_0014,2,2,12.8000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0015__subsample_01.csv,Guava,White guava,White guava,Guava_0015,1,4,11.9000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0015__subsample_02.csv,Guava,White guava,White guava,Guava_0015,2,4,12.2000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0016__subsample_01.csv,Guava,White guava,White guava,Guava_0016,1,5,12.7000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0016__subsample_02.csv,Guava,White guava,White guava,Guava_0016,2,5,11.5000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0017__subsample_01.csv,Guava,White guava,White guava,Guava_0017,1,3,12.7000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0017__subsample_02.csv,Guava,White guava,White guava,Guava_0017,2,3,13.0000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0018__subsample_01.csv,Guava,White guava,White guava,Guava_0018,1,1,13.1000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0018__subsample_02.csv,Guava,White guava,White guava,Guava_0018,2,1,12.8000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0019__subsample_01.csv,Guava,White guava,White guava,Guava_0019,1,4,11.9000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0019__subsample_02.csv,Guava,White guava,White guava,Guava_0019,2,4,12.6000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0020__subsample_01.csv,Guava,White guava,White guava,Guava_0020,1,2,11.7000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0020__subsample_02.csv,Guava,White guava,White guava,Guava_0020,2,2,11.4000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0021__subsample_01.csv,Guava,White guava,White guava,Guava_0021,1,3,13.4000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0021__subsample_02.csv,Guava,White guava,White guava,Guava_0021,2,3,13.1000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0022__subsample_01.csv,Guava,White guava,White guava,Guava_0022,1,5,11.4000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0022__subsample_02.csv,Guava,White guava,White guava,Guava_0022,2,5,11.7000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0023__subsample_01.csv,Guava,White guava,White guava,Guava_0023,1,1,10.3000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0023__subsample_02.csv,Guava,White guava,White guava,Guava_0023,2,1,10.3000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0024__subsample_01.csv,Guava,White guava,White guava,Guava_0024,1,4,12.0000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0024__subsample_02.csv,Guava,White guava,White guava,Guava_0024,2,4,12.3000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0025__subsample_01.csv,Guava,White guava,White guava,Guava_0025,1,5,13.6000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0025__subsample_02.csv,Guava,White guava,White guava,Guava_0025,2,5,14.4000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0026__subsample_01.csv,Guava,White guava,White guava,Guava_0026,1,5,12.6000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0026__subsample_02.csv,Guava,White guava,White guava,Guava_0026,2,5,11.5000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0035__subsample_01.csv,Guava,White guava,White guava,Guava_0035,1,4,6.0000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0035__subsample_02.csv,Guava,White guava,White guava,Guava_0035,2,4,5.5000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0036__subsample_01.csv,Guava,White guava,White guava,Guava_0036,1,3,11.0000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0036__subsample_02.csv,Guava,White guava,White guava,Guava_0036,2,3,9.2000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0038__subsample_01.csv,Guava,White guava,White guava,Guava_0038,1,1,13.4000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0038__subsample_02.csv,Guava,White guava,White guava,Guava_0038,2,1,13.8000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0039__subsample_01.csv,Guava,White guava,White guava,Guava_0039,1,1,14.3000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0039__subsample_02.csv,Guava,White guava,White guava,Guava_0039,2,1,12.7000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0050__subsample_01.csv,Guava,White guava,White guava,Guava_0050,1,2,12.5000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0050__subsample_02.csv,Guava,White guava,White guava,Guava_0050,2,2,12.1000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0051__subsample_01.csv,Guava,White guava,White guava,Guava_0051,1,4,12.0000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0051__subsample_02.csv,Guava,White guava,White guava,Guava_0051,2,4,12.8000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0052__subsample_01.csv,Guava,White guava,White guava,Guava_0052,1,3,13.2000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0052__subsample_02.csv,Guava,White guava,White guava,Guava_0052,2,3,13.7000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0053__subsample_01.csv,Guava,White guava,White guava,Guava_0053,1,5,14.6000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0053__subsample_02.csv,Guava,White guava,White guava,Guava_0053,2,5,16.4000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0054__subsample_01.csv,Guava,White guava,White guava,Guava_0054,1,4,13.2000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0054__subsample_02.csv,Guava,White guava,White guava,Guava_0054,2,4,12.8000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0055__subsample_01.csv,Guava,White guava,White guava,Guava_0055,1,5,14.3000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0055__subsample_02.csv,Guava,White guava,White guava,Guava_0055,2,5,13.2000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0056__subsample_01.csv,Guava,White guava,White guava,Guava_0056,1,5,11.3000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0056__subsample_02.csv,Guava,White guava,White guava,Guava_0056,2,5,11.2000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0057__subsample_01.csv,Guava,White guava,White guava,Guava_0057,1,5,12.2000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0057__subsample_02.csv,Guava,White guava,White guava,Guava_0057,2,5,14.1000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0058__subsample_01.csv,Guava,White guava,White guava,Guava_0058,1,1,14.1000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0058__subsample_02.csv,Guava,White guava,White guava,Guava_0058,2,1,14.0000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0059__subsample_01.csv,Guava,White guava,White guava,Guava_0059,1,2,15.6000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0059__subsample_02.csv,Guava,White guava,White guava,Guava_0059,2,2,15.5000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0060__subsample_01.csv,Guava,White guava,White guava,Guava_0060,1,4,12.0000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0060__subsample_02.csv,Guava,White guava,White guava,Guava_0060,2,4,12.1000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0061__subsample_01.csv,Guava,White guava,White guava,Guava_0061,1,4,14.3000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0061__subsample_02.csv,Guava,White guava,White guava,Guava_0061,2,4,14.4000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0062__subsample_01.csv,Guava,White guava,White guava,Guava_0062,1,2,14.3000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0062__subsample_02.csv,Guava,White guava,White guava,Guava_0062,2,2,14.2000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0063__subsample_01.csv,Guava,White guava,White guava,Guava_0063,1,1,10.8000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0063__subsample_02.csv,Guava,White guava,White guava,Guava_0063,2,1,11.4000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0064__subsample_01.csv,Guava,White guava,White guava,Guava_0064,1,1,13.9000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0064__subsample_02.csv,Guava,White guava,White guava,Guava_0064,2,1,14.2000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0065__subsample_01.csv,Guava,White guava,White guava,Guava_0065,1,2,13.3000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0065__subsample_02.csv,Guava,White guava,White guava,Guava_0065,2,2,12.3000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0066__subsample_01.csv,Guava,White guava,White guava,Guava_0066,1,3,10.0000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0066__subsample_02.csv,Guava,White guava,White guava,Guava_0066,2,3,9.7000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0067__subsample_01.csv,Guava,White guava,White guava,Guava_0067,1,4,16.7000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0067__subsample_02.csv,Guava,White guava,White guava,Guava_0067,2,4,15.8000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0068__subsample_01.csv,Guava,White guava,White guava,Guava_0068,1,4,9.2000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0068__subsample_02.csv,Guava,White guava,White guava,Guava_0068,2,4,10.3000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0069__subsample_01.csv,Guava,White guava,White guava,Guava_0069,1,2,14.6000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0069__subsample_02.csv,Guava,White guava,White guava,Guava_0069,2,2,14.5000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0070__subsample_01.csv,Guava,White guava,White guava,Guava_0070,1,3,13.9000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0070__subsample_02.csv,Guava,White guava,White guava,Guava_0070,2,3,11.9000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0071__subsample_01.csv,Guava,White guava,White guava,Guava_0071,1,4,10.3000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0071__subsample_02.csv,Guava,White guava,White guava,Guava_0071,2,4,9.4000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0072__subsample_01.csv,Guava,White guava,White guava,Guava_0072,1,2,10.4000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0072__subsample_02.csv,Guava,White guava,White guava,Guava_0072,2,2,9.1000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0073__subsample_01.csv,Guava,White guava,White guava,Guava_0073,1,3,12.4000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0073__subsample_02.csv,Guava,White guava,White guava,Guava_0073,2,3,15.0000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0074__subsample_01.csv,Guava,White guava,White guava,Guava_0074,1,4,14.0000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0074__subsample_02.csv,Guava,White guava,White guava,Guava_0074,2,4,14.1000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0075__subsample_01.csv,Guava,White guava,White guava,Guava_0075,1,2,14.5000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0075__subsample_02.csv,Guava,White guava,White guava,Guava_0075,2,2,14.4000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0076__subsample_01.csv,Guava,White guava,White guava,Guava_0076,1,5,11.1000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0076__subsample_02.csv,Guava,White guava,White guava,Guava_0076,2,5,11.9000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0077__subsample_01.csv,Guava,White guava,White guava,Guava_0077,1,5,13.0000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0077__subsample_02.csv,Guava,White guava,White guava,Guava_0077,2,5,11.9000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0078__subsample_01.csv,Guava,White guava,White guava,Guava_0078,1,3,13.6000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0078__subsample_02.csv,Guava,White guava,White guava,Guava_0078,2,3,13.9000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0079__subsample_01.csv,Guava,White guava,White guava,Guava_0079,1,1,13.3000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0079__subsample_02.csv,Guava,White guava,White guava,Guava_0079,2,1,13.5000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0080__subsample_01.csv,Guava,White guava,White guava,Guava_0080,1,3,14.5000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0080__subsample_02.csv,Guava,White guava,White guava,Guava_0080,2,3,14.0000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0081__subsample_01.csv,Guava,White guava,White guava,Guava_0081,1,2,14.4000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0081__subsample_02.csv,Guava,White guava,White guava,Guava_0081,2,2,14.3000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0082__subsample_01.csv,Guava,White guava,White guava,Guava_0082,1,4,12.1000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0082__subsample_02.csv,Guava,White guava,White guava,Guava_0082,2,4,13.5000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0083__subsample_01.csv,Guava,White guava,White guava,Guava_0083,1,3,13.7000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0083__subsample_02.csv,Guava,White guava,White guava,Guava_0083,2,3,15.3000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0084__subsample_01.csv,Guava,White guava,White guava,Guava_0084,1,3,14.2000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0084__subsample_02.csv,Guava,White guava,White guava,Guava_0084,2,3,14.0000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0085__subsample_01.csv,Guava,White guava,White guava,Guava_0085,1,5,10.3000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0085__subsample_02.csv,Guava,White guava,White guava,Guava_0085,2,5,11.9000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0086__subsample_01.csv,Guava,White guava,White guava,Guava_0086,1,3,11.8000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0086__subsample_02.csv,Guava,White guava,White guava,Guava_0086,2,3,12.1000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0087__subsample_01.csv,Guava,White guava,White guava,Guava_0087,1,1,10.2000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0087__subsample_02.csv,Guava,White guava,White guava,Guava_0087,2,1,9.4000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0114__subsample_01.csv,Guava,White guava,White guava,Guava_0114,1,5,13.2000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0114__subsample_02.csv,Guava,White guava,White guava,Guava_0114,2,5,12.8000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0115__subsample_01.csv,Guava,White guava,White guava,Guava_0115,1,2,11.9000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0115__subsample_02.csv,Guava,White guava,White guava,Guava_0115,2,2,12.2000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0116__subsample_01.csv,Guava,White guava,White guava,Guava_0116,1,5,12.7000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0116__subsample_02.csv,Guava,White guava,White guava,Guava_0116,2,5,11.5000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0117__subsample_01.csv,Guava,White guava,White guava,Guava_0117,1,2,12.7000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0117__subsample_02.csv,Guava,White guava,White guava,Guava_0117,2,2,13.0000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0118__subsample_01.csv,Guava,White guava,White guava,Guava_0118,1,1,13.1000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0118__subsample_02.csv,Guava,White guava,White guava,Guava_0118,2,1,12.8000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0119__subsample_01.csv,Guava,White guava,White guava,Guava_0119,1,4,11.9000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0119__subsample_02.csv,Guava,White guava,White guava,Guava_0119,2,4,12.6000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0120__subsample_01.csv,Guava,White guava,White guava,Guava_0120,1,1,11.7000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0120__subsample_02.csv,Guava,White guava,White guava,Guava_0120,2,1,11.4000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0121__subsample_01.csv,Guava,White guava,White guava,Guava_0121,1,4,13.4000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0121__subsample_02.csv,Guava,White guava,White guava,Guava_0121,2,4,13.1000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0122__subsample_01.csv,Guava,White guava,White guava,Guava_0122,1,1,11.4000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0122__subsample_02.csv,Guava,White guava,White guava,Guava_0122,2,1,11.7000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0123__subsample_01.csv,Guava,White guava,White guava,Guava_0123,1,2,10.3000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0123__subsample_02.csv,Guava,White guava,White guava,Guava_0123,2,2,10.3000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0124__subsample_01.csv,Guava,White guava,White guava,Guava_0124,1,1,12.0000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0124__subsample_02.csv,Guava,White guava,White guava,Guava_0124,2,1,12.3000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0125__subsample_01.csv,Guava,White guava,White guava,Guava_0125,1,2,13.6000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0125__subsample_02.csv,Guava,White guava,White guava,Guava_0125,2,2,14.4000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0126__subsample_01.csv,Guava,White guava,White guava,Guava_0126,1,5,12.6000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0126__subsample_02.csv,Guava,White guava,White guava,Guava_0126,2,5,11.5000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0135__subsample_02.csv,Guava,White guava,White guava,Guava_0135,2,4,5.5000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0136__subsample_01.csv,Guava,White guava,White guava,Guava_0136,1,3,11.0000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0136__subsample_02.csv,Guava,White guava,White guava,Guava_0136,2,3,9.2000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0138__subsample_01.csv,Guava,White guava,White guava,Guava_0138,1,4,13.4000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0138__subsample_02.csv,Guava,White guava,White guava,Guava_0138,2,4,13.8000,11.1327,12.5778,all_files
+Guava/White_guava__fruit_0139__subsample_01.csv,Guava,White guava,White guava,Guava_0139,1,3,14.3000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0139__subsample_02.csv,Guava,White guava,White guava,Guava_0139,2,3,12.7000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0150__subsample_01.csv,Guava,White guava,White guava,Guava_0150,1,3,12.5000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0150__subsample_02.csv,Guava,White guava,White guava,Guava_0150,2,3,12.1000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0151__subsample_01.csv,Guava,White guava,White guava,Guava_0151,1,2,12.0000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0151__subsample_02.csv,Guava,White guava,White guava,Guava_0151,2,2,12.8000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0152__subsample_01.csv,Guava,White guava,White guava,Guava_0152,1,1,13.2000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0152__subsample_02.csv,Guava,White guava,White guava,Guava_0152,2,1,13.7000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0153__subsample_01.csv,Guava,White guava,White guava,Guava_0153,1,2,14.6000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0153__subsample_02.csv,Guava,White guava,White guava,Guava_0153,2,2,16.4000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0154__subsample_01.csv,Guava,White guava,White guava,Guava_0154,1,5,13.2000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0154__subsample_02.csv,Guava,White guava,White guava,Guava_0154,2,5,12.8000,11.0276,12.5234,all_files
+Guava/White_guava__fruit_0155__subsample_01.csv,Guava,White guava,White guava,Guava_0155,1,1,14.3000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0155__subsample_02.csv,Guava,White guava,White guava,Guava_0155,2,1,13.2000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0156__subsample_01.csv,Guava,White guava,White guava,Guava_0156,1,1,11.3000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0156__subsample_02.csv,Guava,White guava,White guava,Guava_0156,2,1,11.2000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0157__subsample_01.csv,Guava,White guava,White guava,Guava_0157,1,1,12.2000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0157__subsample_02.csv,Guava,White guava,White guava,Guava_0157,2,1,14.1000,11.0299,12.5114,all_files
+Guava/White_guava__fruit_0158__subsample_01.csv,Guava,White guava,White guava,Guava_0158,1,2,14.1000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0158__subsample_02.csv,Guava,White guava,White guava,Guava_0158,2,2,14.0000,10.9842,12.3140,all_files
+Guava/White_guava__fruit_0159__subsample_01.csv,Guava,White guava,White guava,Guava_0159,1,3,15.6000,11.0285,12.4550,all_files
+Guava/White_guava__fruit_0159__subsample_02.csv,Guava,White guava,White guava,Guava_0159,2,3,15.5000,11.0285,12.4550,all_files
+Mango/Neelam__fruit_0001__subsample_01.csv,Mango,Neelam,Neelam,Mango_0001,1,5,23.2500,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0001__subsample_02.csv,Mango,Neelam,Neelam,Mango_0001,2,5,22.3000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0002__subsample_01.csv,Mango,Neelam,Neelam,Mango_0002,1,2,18.3900,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0002__subsample_02.csv,Mango,Neelam,Neelam,Mango_0002,2,2,27.9000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0003__subsample_01.csv,Mango,Neelam,Neelam,Mango_0003,1,2,26.8800,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0003__subsample_02.csv,Mango,Neelam,Neelam,Mango_0003,2,2,26.9100,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0027__subsample_01.csv,Mango,Neelam,Neelam,Mango_0027,1,4,25.6000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0027__subsample_02.csv,Mango,Neelam,Neelam,Mango_0027,2,4,24.5000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0028__subsample_01.csv,Mango,Neelam,Neelam,Mango_0028,1,1,28.8000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0028__subsample_02.csv,Mango,Neelam,Neelam,Mango_0028,2,1,29.7000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0029__subsample_01.csv,Mango,Neelam,Neelam,Mango_0029,1,1,22.8000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0029__subsample_02.csv,Mango,Neelam,Neelam,Mango_0029,2,1,23.4000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0030__subsample_01.csv,Mango,Neelam,Neelam,Mango_0030,1,4,21.0000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0030__subsample_02.csv,Mango,Neelam,Neelam,Mango_0030,2,4,19.9000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0031__subsample_01.csv,Mango,Neelam,Neelam,Mango_0031,1,2,25.4000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0031__subsample_02.csv,Mango,Neelam,Neelam,Mango_0031,2,2,26.7000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0032__subsample_01.csv,Mango,Neelam,Neelam,Mango_0032,1,1,25.5000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0032__subsample_02.csv,Mango,Neelam,Neelam,Mango_0032,2,1,24.6000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0033__subsample_01.csv,Mango,Neelam,Neelam,Mango_0033,1,5,27.7000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0033__subsample_02.csv,Mango,Neelam,Neelam,Mango_0033,2,5,27.3000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0034__subsample_01.csv,Mango,Neelam,Neelam,Mango_0034,1,4,26.2000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0034__subsample_02.csv,Mango,Neelam,Neelam,Mango_0034,2,4,22.8000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0035__subsample_01.csv,Mango,Neelam,Neelam,Mango_0035,1,3,26.9000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0035__subsample_02.csv,Mango,Neelam,Neelam,Mango_0035,2,3,27.7000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0036__subsample_01.csv,Mango,Neelam,Neelam,Mango_0036,1,1,28.8000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0036__subsample_02.csv,Mango,Neelam,Neelam,Mango_0036,2,1,29.1000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0037__subsample_01.csv,Mango,Neelam,Neelam,Mango_0037,1,3,25.4000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0037__subsample_02.csv,Mango,Neelam,Neelam,Mango_0037,2,3,26.6000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0038__subsample_01.csv,Mango,Neelam,Neelam,Mango_0038,1,3,27.1000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0038__subsample_02.csv,Mango,Neelam,Neelam,Mango_0038,2,3,26.5000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0039__subsample_01.csv,Mango,Neelam,Neelam,Mango_0039,1,2,24.1000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0039__subsample_02.csv,Mango,Neelam,Neelam,Mango_0039,2,2,22.1000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0040__subsample_01.csv,Mango,Neelam,Neelam,Mango_0040,1,3,28.8000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0040__subsample_02.csv,Mango,Neelam,Neelam,Mango_0040,2,3,29.8000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0041__subsample_01.csv,Mango,Neelam,Neelam,Mango_0041,1,2,18.9000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0041__subsample_02.csv,Mango,Neelam,Neelam,Mango_0041,2,2,18.8000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0042__subsample_01.csv,Mango,Neelam,Neelam,Mango_0042,1,1,26.1000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0042__subsample_02.csv,Mango,Neelam,Neelam,Mango_0042,2,1,30.1000,20.7953,25.4143,all_files
+Mango/Neelam__fruit_0043__subsample_01.csv,Mango,Neelam,Neelam,Mango_0043,1,5,24.5000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0043__subsample_02.csv,Mango,Neelam,Neelam,Mango_0043,2,5,25.0000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0044__subsample_01.csv,Mango,Neelam,Neelam,Mango_0044,1,5,25.3000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0044__subsample_02.csv,Mango,Neelam,Neelam,Mango_0044,2,5,26.7000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0045__subsample_01.csv,Mango,Neelam,Neelam,Mango_0045,1,4,27.3000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0045__subsample_02.csv,Mango,Neelam,Neelam,Mango_0045,2,4,24.8000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0046__subsample_01.csv,Mango,Neelam,Neelam,Mango_0046,1,4,28.4000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0046__subsample_02.csv,Mango,Neelam,Neelam,Mango_0046,2,4,29.5000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0047__subsample_01.csv,Mango,Neelam,Neelam,Mango_0047,1,3,25.8000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0047__subsample_02.csv,Mango,Neelam,Neelam,Mango_0047,2,3,25.1000,20.6428,25.3961,all_files
+Mango/Neelam__fruit_0048__subsample_01.csv,Mango,Neelam,Neelam,Mango_0048,1,2,26.1200,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0048__subsample_02.csv,Mango,Neelam,Neelam,Mango_0048,2,2,26.3000,21.1609,26.1579,all_files
+Mango/Neelam__fruit_0049__subsample_01.csv,Mango,Neelam,Neelam,Mango_0049,1,4,25.9000,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0049__subsample_02.csv,Mango,Neelam,Neelam,Mango_0049,2,4,26.8800,21.0135,25.8179,all_files
+Mango/Neelam__fruit_0050__subsample_01.csv,Mango,Neelam,Neelam,Mango_0050,1,5,27.3000,20.8534,25.6791,all_files
+Mango/Neelam__fruit_0050__subsample_02.csv,Mango,Neelam,Neelam,Mango_0050,2,5,27.9000,20.8534,25.6791,all_files
+Mango/Totapuri__fruit_0004__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0004,1,1,17.1300,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0004__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0004,2,1,15.5600,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0005__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0005,1,3,19.1900,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0005__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0005,2,3,18.9500,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0006__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0006,1,2,20.5200,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0006__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0006,2,2,21.4600,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0007__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0007,1,1,18.6000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0007__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0007,2,1,18.8000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0008__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0008,1,4,16.6000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0008__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0008,2,4,16.7000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0009__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0009,1,4,17.8000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0009__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0009,2,4,18.3000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0010__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0010,1,2,16.5000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0010__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0010,2,2,15.1000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0011__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0011,1,5,20.1000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0011__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0011,2,5,19.2000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0011__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0011,3,5,18.7000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0012__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0012,1,4,15.4000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0012__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0012,2,4,14.8000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0013__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0013,1,5,16.7000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0013__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0013,2,5,16.5000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0014__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0014,1,3,13.9000,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0014__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0014,2,3,14.9000,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0015__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0015,1,2,16.7000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0015__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0015,2,2,13.6000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0015__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0015,3,2,15.0000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0016__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0016,1,5,18.2000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0016__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0016,2,5,19.2000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0017__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0017,1,1,15.3000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0017__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0017,2,1,15.1000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0018__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0018,1,4,14.5000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0018__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0018,2,4,14.1000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0018__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0018,3,4,13.4000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0019__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0019,1,1,19.1000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0019__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0019,2,1,19.7000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0019__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0019,3,1,21.4000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0020__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0020,1,2,16.5000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0020__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0020,2,2,17.4000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0020__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0020,3,2,15.7000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0021__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0021,1,1,10.9000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0021__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0021,2,1,12.8000,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0022__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0022,1,3,17.3000,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0022__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0022,2,3,17.7000,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0023__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0023,1,3,15.4000,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0023__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0023,2,3,17.3000,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0023__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0023,3,3,17.6000,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0024__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0024,1,2,14.6000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0024__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0024,2,2,13.1000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0024__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0024,3,2,13.0000,21.1609,16.8778,all_files
+Mango/Totapuri__fruit_0025__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0025,1,4,14.6000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0025__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0025,2,4,14.7000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0025__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0025,3,4,16.4000,21.0135,16.9778,all_files
+Mango/Totapuri__fruit_0026__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0026,1,5,16.5000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0026__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0026,2,5,16.7000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0026__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0026,3,5,15.4000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0051__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0051,1,3,20.3800,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0051__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0051,2,3,19.9300,20.6428,16.5420,all_files
+Mango/Totapuri__fruit_0052__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0052,1,1,18.1200,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0052__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0052,2,1,17.9500,20.7953,16.6476,all_files
+Mango/Totapuri__fruit_0053__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0053,1,5,16.6000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0053__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0053,2,5,15.9000,20.8534,16.5202,all_files
+Mango/Totapuri__fruit_0053__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0053,3,5,17.0000,20.8534,16.5202,all_files
+Guava/Red_guava__fruit_0003__subsample_01.csv,Guava,Red guava,Red guava,Guava_0003,1,4,8.3000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0004__subsample_01.csv,Guava,Red guava,Red guava,Guava_0004,1,3,8.0000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0004__subsample_02.csv,Guava,Red guava,Red guava,Guava_0004,2,3,8.0000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0005__subsample_02.csv,Guava,Red guava,Red guava,Guava_0005,2,1,9.9000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0009__subsample_01.csv,Guava,Red guava,Red guava,Guava_0009,1,3,12.0000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0009__subsample_02.csv,Guava,Red guava,Red guava,Guava_0009,2,3,11.5000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0010__subsample_01.csv,Guava,Red guava,Red guava,Guava_0010,1,2,9.8000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0010__subsample_02.csv,Guava,Red guava,Red guava,Guava_0010,2,2,9.5000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0011__subsample_01.csv,Guava,Red guava,Red guava,Guava_0011,1,5,9.5000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0011__subsample_02.csv,Guava,Red guava,Red guava,Guava_0011,2,5,10.2000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0012__subsample_01.csv,Guava,Red guava,Red guava,Guava_0012,1,2,7.6000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0012__subsample_02.csv,Guava,Red guava,Red guava,Guava_0012,2,2,7.1000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0012__subsample_03.csv,Guava,Red guava,Red guava,Guava_0012,3,2,7.2000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0013__subsample_01.csv,Guava,Red guava,Red guava,Guava_0013,1,5,8.4000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0013__subsample_02.csv,Guava,Red guava,Red guava,Guava_0013,2,5,8.5000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0027__subsample_01.csv,Guava,Red guava,Red guava,Guava_0027,1,2,9.0000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0027__subsample_02.csv,Guava,Red guava,Red guava,Guava_0027,2,2,8.1000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0028__subsample_01.csv,Guava,Red guava,Red guava,Guava_0028,1,1,9.0000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0028__subsample_02.csv,Guava,Red guava,Red guava,Guava_0028,2,1,8.8000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0029__subsample_01.csv,Guava,Red guava,Red guava,Guava_0029,1,5,11.2000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0029__subsample_02.csv,Guava,Red guava,Red guava,Guava_0029,2,5,11.0000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0030__subsample_01.csv,Guava,Red guava,Red guava,Guava_0030,1,4,9.2000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0030__subsample_02.csv,Guava,Red guava,Red guava,Guava_0030,2,4,8.4000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0031__subsample_01.csv,Guava,Red guava,Red guava,Guava_0031,1,3,9.6000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0031__subsample_02.csv,Guava,Red guava,Red guava,Guava_0031,2,3,10.3000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0032__subsample_01.csv,Guava,Red guava,Red guava,Guava_0032,1,3,10.8000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0032__subsample_02.csv,Guava,Red guava,Red guava,Guava_0032,2,3,10.4000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0033__subsample_01.csv,Guava,Red guava,Red guava,Guava_0033,1,4,11.1000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0033__subsample_02.csv,Guava,Red guava,Red guava,Guava_0033,2,4,9.4000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0034__subsample_01.csv,Guava,Red guava,Red guava,Guava_0034,1,3,8.1000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0034__subsample_02.csv,Guava,Red guava,Red guava,Guava_0034,2,3,8.5000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0037__subsample_01.csv,Guava,Red guava,Red guava,Guava_0037,1,2,11.3000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0037__subsample_02.csv,Guava,Red guava,Red guava,Guava_0037,2,2,11.5000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0040__subsample_01.csv,Guava,Red guava,Red guava,Guava_0040,1,5,7.3000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0040__subsample_02.csv,Guava,Red guava,Red guava,Guava_0040,2,5,12.1000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0041__subsample_01.csv,Guava,Red guava,Red guava,Guava_0041,1,1,9.1000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0041__subsample_02.csv,Guava,Red guava,Red guava,Guava_0041,2,1,10.2000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0042__subsample_01.csv,Guava,Red guava,Red guava,Guava_0042,1,2,10.4000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0042__subsample_02.csv,Guava,Red guava,Red guava,Guava_0042,2,2,10.8000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0043__subsample_01.csv,Guava,Red guava,Red guava,Guava_0043,1,3,9.2000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0043__subsample_02.csv,Guava,Red guava,Red guava,Guava_0043,2,3,9.3000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0044__subsample_01.csv,Guava,Red guava,Red guava,Guava_0044,1,4,9.1000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0044__subsample_02.csv,Guava,Red guava,Red guava,Guava_0044,2,4,8.6000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0045__subsample_01.csv,Guava,Red guava,Red guava,Guava_0045,1,1,11.0000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0045__subsample_02.csv,Guava,Red guava,Red guava,Guava_0045,2,1,10.9000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0046__subsample_01.csv,Guava,Red guava,Red guava,Guava_0046,1,2,10.7000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0046__subsample_02.csv,Guava,Red guava,Red guava,Guava_0046,2,2,10.1000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0047__subsample_01.csv,Guava,Red guava,Red guava,Guava_0047,1,5,9.4000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0047__subsample_02.csv,Guava,Red guava,Red guava,Guava_0047,2,5,9.2000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0048__subsample_01.csv,Guava,Red guava,Red guava,Guava_0048,1,2,10.5000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0048__subsample_02.csv,Guava,Red guava,Red guava,Guava_0048,2,2,10.6000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0049__subsample_01.csv,Guava,Red guava,Red guava,Guava_0049,1,4,9.1000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0049__subsample_02.csv,Guava,Red guava,Red guava,Guava_0049,2,4,8.9000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0088__subsample_01.csv,Guava,Red guava,Red guava,Guava_0088,1,4,9.3000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0088__subsample_02.csv,Guava,Red guava,Red guava,Guava_0088,2,4,9.5000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0089__subsample_01.csv,Guava,Red guava,Red guava,Guava_0089,1,4,8.8000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0089__subsample_02.csv,Guava,Red guava,Red guava,Guava_0089,2,4,7.5000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0090__subsample_01.csv,Guava,Red guava,Red guava,Guava_0090,1,5,9.6000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0090__subsample_02.csv,Guava,Red guava,Red guava,Guava_0090,2,5,9.1000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0091__subsample_01.csv,Guava,Red guava,Red guava,Guava_0091,1,2,8.5000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0091__subsample_02.csv,Guava,Red guava,Red guava,Guava_0091,2,2,8.8000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0092__subsample_01.csv,Guava,Red guava,Red guava,Guava_0092,1,2,10.2000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0092__subsample_02.csv,Guava,Red guava,Red guava,Guava_0092,2,2,10.2000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0093__subsample_01.csv,Guava,Red guava,Red guava,Guava_0093,1,1,7.4000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0093__subsample_02.csv,Guava,Red guava,Red guava,Guava_0093,2,1,8.6000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0094__subsample_01.csv,Guava,Red guava,Red guava,Guava_0094,1,3,9.6000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0094__subsample_02.csv,Guava,Red guava,Red guava,Guava_0094,2,3,9.9000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0095__subsample_01.csv,Guava,Red guava,Red guava,Guava_0095,1,3,7.4000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0095__subsample_02.csv,Guava,Red guava,Red guava,Guava_0095,2,3,7.8000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0096__subsample_01.csv,Guava,Red guava,Red guava,Guava_0096,1,5,9.8000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0096__subsample_02.csv,Guava,Red guava,Red guava,Guava_0096,2,5,9.5000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0097__subsample_01.csv,Guava,Red guava,Red guava,Guava_0097,1,4,7.7000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0097__subsample_02.csv,Guava,Red guava,Red guava,Guava_0097,2,4,8.0000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0098__subsample_01.csv,Guava,Red guava,Red guava,Guava_0098,1,4,10.1000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0098__subsample_02.csv,Guava,Red guava,Red guava,Guava_0098,2,4,9.8000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0099__subsample_01.csv,Guava,Red guava,Red guava,Guava_0099,1,2,10.3000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0099__subsample_02.csv,Guava,Red guava,Red guava,Guava_0099,2,2,10.3000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0100__subsample_01.csv,Guava,Red guava,Red guava,Guava_0100,1,5,11.0000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0100__subsample_02.csv,Guava,Red guava,Red guava,Guava_0100,2,5,10.7000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0103__subsample_01.csv,Guava,Red guava,Red guava,Guava_0103,1,1,8.3000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0103__subsample_02.csv,Guava,Red guava,Red guava,Guava_0103,2,1,8.4000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0104__subsample_01.csv,Guava,Red guava,Red guava,Guava_0104,1,2,8.0000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0104__subsample_02.csv,Guava,Red guava,Red guava,Guava_0104,2,2,8.0000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0105__subsample_01.csv,Guava,Red guava,Red guava,Guava_0105,1,4,9.3000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0105__subsample_02.csv,Guava,Red guava,Red guava,Guava_0105,2,4,9.9000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0109__subsample_01.csv,Guava,Red guava,Red guava,Guava_0109,1,4,12.0000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0109__subsample_02.csv,Guava,Red guava,Red guava,Guava_0109,2,4,11.5000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0110__subsample_01.csv,Guava,Red guava,Red guava,Guava_0110,1,3,9.8000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0110__subsample_02.csv,Guava,Red guava,Red guava,Guava_0110,2,3,9.5000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0111__subsample_01.csv,Guava,Red guava,Red guava,Guava_0111,1,4,9.5000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0111__subsample_02.csv,Guava,Red guava,Red guava,Guava_0111,2,4,10.2000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0112__subsample_01.csv,Guava,Red guava,Red guava,Guava_0112,1,2,7.6000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0112__subsample_02.csv,Guava,Red guava,Red guava,Guava_0112,2,2,7.1000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0112__subsample_03.csv,Guava,Red guava,Red guava,Guava_0112,3,2,7.2000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0113__subsample_01.csv,Guava,Red guava,Red guava,Guava_0113,1,3,8.4000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0113__subsample_02.csv,Guava,Red guava,Red guava,Guava_0113,2,3,8.5000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0133__subsample_01.csv,Guava,Red guava,Red guava,Guava_0133,1,1,11.1000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0133__subsample_02.csv,Guava,Red guava,Red guava,Guava_0133,2,1,9.4000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0134__subsample_01.csv,Guava,Red guava,Red guava,Guava_0134,1,5,8.1000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0134__subsample_02.csv,Guava,Red guava,Red guava,Guava_0134,2,5,8.5000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0137__subsample_01.csv,Guava,Red guava,Red guava,Guava_0137,1,5,11.3000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0137__subsample_02.csv,Guava,Red guava,Red guava,Guava_0137,2,5,11.5000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0140__subsample_01.csv,Guava,Red guava,Red guava,Guava_0140,1,1,7.3000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0140__subsample_02.csv,Guava,Red guava,Red guava,Guava_0140,2,1,12.1000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0141__subsample_01.csv,Guava,Red guava,Red guava,Guava_0141,1,1,9.1000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0141__subsample_02.csv,Guava,Red guava,Red guava,Guava_0141,2,1,10.2000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0142__subsample_01.csv,Guava,Red guava,Red guava,Guava_0142,1,1,10.4000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0142__subsample_02.csv,Guava,Red guava,Red guava,Guava_0142,2,1,10.8000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0143__subsample_01.csv,Guava,Red guava,Red guava,Guava_0143,1,1,9.2000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0143__subsample_02.csv,Guava,Red guava,Red guava,Guava_0143,2,1,9.3000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0144__subsample_01.csv,Guava,Red guava,Red guava,Guava_0144,1,2,9.1000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0144__subsample_02.csv,Guava,Red guava,Red guava,Guava_0144,2,2,8.6000,11.1151,9.5596,spectral_qc_pass
+Guava/Red_guava__fruit_0145__subsample_01.csv,Guava,Red guava,Red guava,Guava_0145,1,5,11.0000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0145__subsample_02.csv,Guava,Red guava,Red guava,Guava_0145,2,5,10.9000,11.1085,9.3890,spectral_qc_pass
+Guava/Red_guava__fruit_0146__subsample_01.csv,Guava,Red guava,Red guava,Guava_0146,1,3,10.7000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0146__subsample_02.csv,Guava,Red guava,Red guava,Guava_0146,2,3,10.1000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0147__subsample_01.csv,Guava,Red guava,Red guava,Guava_0147,1,1,9.4000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0147__subsample_02.csv,Guava,Red guava,Red guava,Guava_0147,2,1,9.2000,11.1624,9.4707,spectral_qc_pass
+Guava/Red_guava__fruit_0148__subsample_01.csv,Guava,Red guava,Red guava,Guava_0148,1,4,10.5000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0148__subsample_02.csv,Guava,Red guava,Red guava,Guava_0148,2,4,10.6000,11.2338,9.4887,spectral_qc_pass
+Guava/Red_guava__fruit_0149__subsample_01.csv,Guava,Red guava,Red guava,Guava_0149,1,3,9.1000,11.1664,9.5031,spectral_qc_pass
+Guava/Red_guava__fruit_0149__subsample_02.csv,Guava,Red guava,Red guava,Guava_0149,2,3,8.9000,11.1664,9.5031,spectral_qc_pass
+Guava/Thai_guava__fruit_0101__subsample_01.csv,Guava,Thai guava,Thai guava,Guava_0101,1,1,9.3000,11.1624,7.3333,spectral_qc_pass
+Guava/Thai_guava__fruit_0101__subsample_03.csv,Guava,Thai guava,Thai guava,Guava_0101,3,1,9.0000,11.1624,7.3333,spectral_qc_pass
+Guava/Thai_guava__fruit_0102__subsample_01.csv,Guava,Thai guava,Thai guava,Guava_0102,1,3,6.9000,11.1664,9.1500,spectral_qc_pass
+Guava/Thai_guava__fruit_0102__subsample_02.csv,Guava,Thai guava,Thai guava,Guava_0102,2,3,7.5000,11.1664,9.1500,spectral_qc_pass
+Guava/Thai_guava__fruit_0102__subsample_03.csv,Guava,Thai guava,Thai guava,Guava_0102,3,3,7.6000,11.1664,9.1500,spectral_qc_pass
+Guava/White__fruit_0106__subsample_01.csv,Guava,White guava,White,Guava_0106,1,1,10.1000,11.1624,12.5182,spectral_qc_pass
+Guava/White__fruit_0106__subsample_02.csv,Guava,White guava,White,Guava_0106,2,1,11.4000,11.1624,12.5182,spectral_qc_pass
+Guava/White__fruit_0106__subsample_03.csv,Guava,White guava,White,Guava_0106,3,1,10.1000,11.1624,12.5182,spectral_qc_pass
+Guava/White__fruit_0107__subsample_01.csv,Guava,White guava,White,Guava_0107,1,5,11.4000,11.1085,12.5597,spectral_qc_pass
+Guava/White__fruit_0107__subsample_02.csv,Guava,White guava,White,Guava_0107,2,5,10.9000,11.1085,12.5597,spectral_qc_pass
+Guava/White__fruit_0108__subsample_01.csv,Guava,White guava,White,Guava_0108,1,3,10.5000,11.1664,12.4921,spectral_qc_pass
+Guava/White__fruit_0108__subsample_02.csv,Guava,White guava,White,Guava_0108,2,3,10.3000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0006__subsample_01.csv,Guava,White guava,White guava,Guava_0006,1,3,10.1000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0006__subsample_02.csv,Guava,White guava,White guava,Guava_0006,2,3,11.4000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0006__subsample_03.csv,Guava,White guava,White guava,Guava_0006,3,3,10.1000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0007__subsample_01.csv,Guava,White guava,White guava,Guava_0007,1,5,11.4000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0007__subsample_02.csv,Guava,White guava,White guava,Guava_0007,2,5,10.9000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0008__subsample_01.csv,Guava,White guava,White guava,Guava_0008,1,5,10.5000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0008__subsample_02.csv,Guava,White guava,White guava,Guava_0008,2,5,10.3000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0014__subsample_01.csv,Guava,White guava,White guava,Guava_0014,1,2,13.2000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0014__subsample_02.csv,Guava,White guava,White guava,Guava_0014,2,2,12.8000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0015__subsample_01.csv,Guava,White guava,White guava,Guava_0015,1,4,11.9000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0015__subsample_02.csv,Guava,White guava,White guava,Guava_0015,2,4,12.2000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0016__subsample_01.csv,Guava,White guava,White guava,Guava_0016,1,5,12.7000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0016__subsample_02.csv,Guava,White guava,White guava,Guava_0016,2,5,11.5000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0017__subsample_01.csv,Guava,White guava,White guava,Guava_0017,1,3,12.7000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0017__subsample_02.csv,Guava,White guava,White guava,Guava_0017,2,3,13.0000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0018__subsample_01.csv,Guava,White guava,White guava,Guava_0018,1,1,13.1000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0018__subsample_02.csv,Guava,White guava,White guava,Guava_0018,2,1,12.8000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0019__subsample_01.csv,Guava,White guava,White guava,Guava_0019,1,4,11.9000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0019__subsample_02.csv,Guava,White guava,White guava,Guava_0019,2,4,12.6000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0020__subsample_01.csv,Guava,White guava,White guava,Guava_0020,1,2,11.7000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0020__subsample_02.csv,Guava,White guava,White guava,Guava_0020,2,2,11.4000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0021__subsample_01.csv,Guava,White guava,White guava,Guava_0021,1,3,13.4000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0021__subsample_02.csv,Guava,White guava,White guava,Guava_0021,2,3,13.1000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0022__subsample_01.csv,Guava,White guava,White guava,Guava_0022,1,5,11.4000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0022__subsample_02.csv,Guava,White guava,White guava,Guava_0022,2,5,11.7000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0023__subsample_01.csv,Guava,White guava,White guava,Guava_0023,1,1,10.3000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0023__subsample_02.csv,Guava,White guava,White guava,Guava_0023,2,1,10.3000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0024__subsample_01.csv,Guava,White guava,White guava,Guava_0024,1,4,12.0000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0024__subsample_02.csv,Guava,White guava,White guava,Guava_0024,2,4,12.3000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0025__subsample_01.csv,Guava,White guava,White guava,Guava_0025,1,5,13.6000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0025__subsample_02.csv,Guava,White guava,White guava,Guava_0025,2,5,14.4000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0026__subsample_01.csv,Guava,White guava,White guava,Guava_0026,1,5,12.6000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0026__subsample_02.csv,Guava,White guava,White guava,Guava_0026,2,5,11.5000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0035__subsample_01.csv,Guava,White guava,White guava,Guava_0035,1,4,6.0000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0035__subsample_02.csv,Guava,White guava,White guava,Guava_0035,2,4,5.5000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0036__subsample_01.csv,Guava,White guava,White guava,Guava_0036,1,3,11.0000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0036__subsample_02.csv,Guava,White guava,White guava,Guava_0036,2,3,9.2000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0038__subsample_01.csv,Guava,White guava,White guava,Guava_0038,1,1,13.4000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0038__subsample_02.csv,Guava,White guava,White guava,Guava_0038,2,1,13.8000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0039__subsample_01.csv,Guava,White guava,White guava,Guava_0039,1,1,14.3000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0039__subsample_02.csv,Guava,White guava,White guava,Guava_0039,2,1,12.7000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0050__subsample_01.csv,Guava,White guava,White guava,Guava_0050,1,2,12.5000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0050__subsample_02.csv,Guava,White guava,White guava,Guava_0050,2,2,12.1000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0051__subsample_01.csv,Guava,White guava,White guava,Guava_0051,1,4,12.0000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0051__subsample_02.csv,Guava,White guava,White guava,Guava_0051,2,4,12.8000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0052__subsample_01.csv,Guava,White guava,White guava,Guava_0052,1,3,13.2000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0052__subsample_02.csv,Guava,White guava,White guava,Guava_0052,2,3,13.7000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0053__subsample_01.csv,Guava,White guava,White guava,Guava_0053,1,5,14.6000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0053__subsample_02.csv,Guava,White guava,White guava,Guava_0053,2,5,16.4000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0054__subsample_01.csv,Guava,White guava,White guava,Guava_0054,1,4,13.2000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0054__subsample_02.csv,Guava,White guava,White guava,Guava_0054,2,4,12.8000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0055__subsample_01.csv,Guava,White guava,White guava,Guava_0055,1,5,14.3000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0055__subsample_02.csv,Guava,White guava,White guava,Guava_0055,2,5,13.2000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0056__subsample_01.csv,Guava,White guava,White guava,Guava_0056,1,5,11.3000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0056__subsample_02.csv,Guava,White guava,White guava,Guava_0056,2,5,11.2000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0057__subsample_01.csv,Guava,White guava,White guava,Guava_0057,1,5,12.2000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0057__subsample_02.csv,Guava,White guava,White guava,Guava_0057,2,5,14.1000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0058__subsample_01.csv,Guava,White guava,White guava,Guava_0058,1,1,14.1000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0058__subsample_02.csv,Guava,White guava,White guava,Guava_0058,2,1,14.0000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0059__subsample_01.csv,Guava,White guava,White guava,Guava_0059,1,2,15.6000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0059__subsample_02.csv,Guava,White guava,White guava,Guava_0059,2,2,15.5000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0060__subsample_01.csv,Guava,White guava,White guava,Guava_0060,1,4,12.0000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0060__subsample_02.csv,Guava,White guava,White guava,Guava_0060,2,4,12.1000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0061__subsample_01.csv,Guava,White guava,White guava,Guava_0061,1,4,14.3000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0061__subsample_02.csv,Guava,White guava,White guava,Guava_0061,2,4,14.4000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0062__subsample_01.csv,Guava,White guava,White guava,Guava_0062,1,2,14.3000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0062__subsample_02.csv,Guava,White guava,White guava,Guava_0062,2,2,14.2000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0063__subsample_01.csv,Guava,White guava,White guava,Guava_0063,1,1,10.8000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0063__subsample_02.csv,Guava,White guava,White guava,Guava_0063,2,1,11.4000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0064__subsample_01.csv,Guava,White guava,White guava,Guava_0064,1,1,13.9000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0064__subsample_02.csv,Guava,White guava,White guava,Guava_0064,2,1,14.2000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0065__subsample_01.csv,Guava,White guava,White guava,Guava_0065,1,2,13.3000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0065__subsample_02.csv,Guava,White guava,White guava,Guava_0065,2,2,12.3000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0066__subsample_01.csv,Guava,White guava,White guava,Guava_0066,1,3,10.0000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0066__subsample_02.csv,Guava,White guava,White guava,Guava_0066,2,3,9.7000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0067__subsample_01.csv,Guava,White guava,White guava,Guava_0067,1,4,16.7000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0067__subsample_02.csv,Guava,White guava,White guava,Guava_0067,2,4,15.8000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0068__subsample_01.csv,Guava,White guava,White guava,Guava_0068,1,4,9.2000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0068__subsample_02.csv,Guava,White guava,White guava,Guava_0068,2,4,10.3000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0069__subsample_01.csv,Guava,White guava,White guava,Guava_0069,1,2,14.6000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0069__subsample_02.csv,Guava,White guava,White guava,Guava_0069,2,2,14.5000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0070__subsample_01.csv,Guava,White guava,White guava,Guava_0070,1,3,13.9000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0070__subsample_02.csv,Guava,White guava,White guava,Guava_0070,2,3,11.9000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0071__subsample_01.csv,Guava,White guava,White guava,Guava_0071,1,4,10.3000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0071__subsample_02.csv,Guava,White guava,White guava,Guava_0071,2,4,9.4000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0072__subsample_01.csv,Guava,White guava,White guava,Guava_0072,1,2,10.4000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0072__subsample_02.csv,Guava,White guava,White guava,Guava_0072,2,2,9.1000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0073__subsample_01.csv,Guava,White guava,White guava,Guava_0073,1,3,12.4000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0073__subsample_02.csv,Guava,White guava,White guava,Guava_0073,2,3,15.0000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0074__subsample_01.csv,Guava,White guava,White guava,Guava_0074,1,4,14.0000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0074__subsample_02.csv,Guava,White guava,White guava,Guava_0074,2,4,14.1000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0075__subsample_01.csv,Guava,White guava,White guava,Guava_0075,1,2,14.5000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0075__subsample_02.csv,Guava,White guava,White guava,Guava_0075,2,2,14.4000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0076__subsample_01.csv,Guava,White guava,White guava,Guava_0076,1,5,11.1000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0076__subsample_02.csv,Guava,White guava,White guava,Guava_0076,2,5,11.9000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0077__subsample_01.csv,Guava,White guava,White guava,Guava_0077,1,5,13.0000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0077__subsample_02.csv,Guava,White guava,White guava,Guava_0077,2,5,11.9000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0078__subsample_01.csv,Guava,White guava,White guava,Guava_0078,1,3,13.6000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0078__subsample_02.csv,Guava,White guava,White guava,Guava_0078,2,3,13.9000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0079__subsample_01.csv,Guava,White guava,White guava,Guava_0079,1,1,13.3000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0079__subsample_02.csv,Guava,White guava,White guava,Guava_0079,2,1,13.5000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0080__subsample_01.csv,Guava,White guava,White guava,Guava_0080,1,3,14.5000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0080__subsample_02.csv,Guava,White guava,White guava,Guava_0080,2,3,14.0000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0081__subsample_01.csv,Guava,White guava,White guava,Guava_0081,1,2,14.4000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0081__subsample_02.csv,Guava,White guava,White guava,Guava_0081,2,2,14.3000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0082__subsample_01.csv,Guava,White guava,White guava,Guava_0082,1,4,12.1000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0082__subsample_02.csv,Guava,White guava,White guava,Guava_0082,2,4,13.5000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0083__subsample_01.csv,Guava,White guava,White guava,Guava_0083,1,3,13.7000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0083__subsample_02.csv,Guava,White guava,White guava,Guava_0083,2,3,15.3000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0084__subsample_01.csv,Guava,White guava,White guava,Guava_0084,1,3,14.2000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0084__subsample_02.csv,Guava,White guava,White guava,Guava_0084,2,3,14.0000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0085__subsample_01.csv,Guava,White guava,White guava,Guava_0085,1,5,10.3000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0085__subsample_02.csv,Guava,White guava,White guava,Guava_0085,2,5,11.9000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0086__subsample_01.csv,Guava,White guava,White guava,Guava_0086,1,3,11.8000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0086__subsample_02.csv,Guava,White guava,White guava,Guava_0086,2,3,12.1000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0087__subsample_01.csv,Guava,White guava,White guava,Guava_0087,1,1,10.2000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0087__subsample_02.csv,Guava,White guava,White guava,Guava_0087,2,1,9.4000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0114__subsample_01.csv,Guava,White guava,White guava,Guava_0114,1,5,13.2000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0114__subsample_02.csv,Guava,White guava,White guava,Guava_0114,2,5,12.8000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0115__subsample_01.csv,Guava,White guava,White guava,Guava_0115,1,2,11.9000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0115__subsample_02.csv,Guava,White guava,White guava,Guava_0115,2,2,12.2000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0116__subsample_01.csv,Guava,White guava,White guava,Guava_0116,1,5,12.7000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0116__subsample_02.csv,Guava,White guava,White guava,Guava_0116,2,5,11.5000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0117__subsample_01.csv,Guava,White guava,White guava,Guava_0117,1,2,12.7000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0117__subsample_02.csv,Guava,White guava,White guava,Guava_0117,2,2,13.0000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0118__subsample_01.csv,Guava,White guava,White guava,Guava_0118,1,1,13.1000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0118__subsample_02.csv,Guava,White guava,White guava,Guava_0118,2,1,12.8000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0119__subsample_01.csv,Guava,White guava,White guava,Guava_0119,1,4,11.9000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0119__subsample_02.csv,Guava,White guava,White guava,Guava_0119,2,4,12.6000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0135__subsample_02.csv,Guava,White guava,White guava,Guava_0135,2,4,5.5000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0136__subsample_01.csv,Guava,White guava,White guava,Guava_0136,1,3,11.0000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0136__subsample_02.csv,Guava,White guava,White guava,Guava_0136,2,3,9.2000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0138__subsample_01.csv,Guava,White guava,White guava,Guava_0138,1,4,13.4000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0138__subsample_02.csv,Guava,White guava,White guava,Guava_0138,2,4,13.8000,11.2338,12.6364,spectral_qc_pass
+Guava/White_guava__fruit_0139__subsample_01.csv,Guava,White guava,White guava,Guava_0139,1,3,14.3000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0139__subsample_02.csv,Guava,White guava,White guava,Guava_0139,2,3,12.7000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0150__subsample_01.csv,Guava,White guava,White guava,Guava_0150,1,3,12.5000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0150__subsample_02.csv,Guava,White guava,White guava,Guava_0150,2,3,12.1000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0151__subsample_01.csv,Guava,White guava,White guava,Guava_0151,1,2,12.0000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0151__subsample_02.csv,Guava,White guava,White guava,Guava_0151,2,2,12.8000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0152__subsample_01.csv,Guava,White guava,White guava,Guava_0152,1,1,13.2000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0152__subsample_02.csv,Guava,White guava,White guava,Guava_0152,2,1,13.7000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0153__subsample_01.csv,Guava,White guava,White guava,Guava_0153,1,2,14.6000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0153__subsample_02.csv,Guava,White guava,White guava,Guava_0153,2,2,16.4000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0154__subsample_01.csv,Guava,White guava,White guava,Guava_0154,1,5,13.2000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0154__subsample_02.csv,Guava,White guava,White guava,Guava_0154,2,5,12.8000,11.1085,12.5597,spectral_qc_pass
+Guava/White_guava__fruit_0155__subsample_01.csv,Guava,White guava,White guava,Guava_0155,1,1,14.3000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0155__subsample_02.csv,Guava,White guava,White guava,Guava_0155,2,1,13.2000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0156__subsample_01.csv,Guava,White guava,White guava,Guava_0156,1,1,11.3000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0156__subsample_02.csv,Guava,White guava,White guava,Guava_0156,2,1,11.2000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0157__subsample_01.csv,Guava,White guava,White guava,Guava_0157,1,1,12.2000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0157__subsample_02.csv,Guava,White guava,White guava,Guava_0157,2,1,14.1000,11.1624,12.5182,spectral_qc_pass
+Guava/White_guava__fruit_0158__subsample_01.csv,Guava,White guava,White guava,Guava_0158,1,2,14.1000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0158__subsample_02.csv,Guava,White guava,White guava,Guava_0158,2,2,14.0000,11.1151,12.3293,spectral_qc_pass
+Guava/White_guava__fruit_0159__subsample_01.csv,Guava,White guava,White guava,Guava_0159,1,3,15.6000,11.1664,12.4921,spectral_qc_pass
+Guava/White_guava__fruit_0159__subsample_02.csv,Guava,White guava,White guava,Guava_0159,2,3,15.5000,11.1664,12.4921,spectral_qc_pass
+Mango/Neelam__fruit_0001__subsample_01.csv,Mango,Neelam,Neelam,Mango_0001,1,5,23.2500,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0001__subsample_02.csv,Mango,Neelam,Neelam,Mango_0001,2,5,22.3000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0002__subsample_01.csv,Mango,Neelam,Neelam,Mango_0002,1,2,18.3900,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0002__subsample_02.csv,Mango,Neelam,Neelam,Mango_0002,2,2,27.9000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0003__subsample_01.csv,Mango,Neelam,Neelam,Mango_0003,1,2,26.8800,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0003__subsample_02.csv,Mango,Neelam,Neelam,Mango_0003,2,2,26.9100,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0027__subsample_01.csv,Mango,Neelam,Neelam,Mango_0027,1,4,25.6000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0027__subsample_02.csv,Mango,Neelam,Neelam,Mango_0027,2,4,24.5000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0028__subsample_01.csv,Mango,Neelam,Neelam,Mango_0028,1,1,28.8000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0028__subsample_02.csv,Mango,Neelam,Neelam,Mango_0028,2,1,29.7000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0029__subsample_01.csv,Mango,Neelam,Neelam,Mango_0029,1,1,22.8000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0029__subsample_02.csv,Mango,Neelam,Neelam,Mango_0029,2,1,23.4000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0030__subsample_01.csv,Mango,Neelam,Neelam,Mango_0030,1,4,21.0000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0030__subsample_02.csv,Mango,Neelam,Neelam,Mango_0030,2,4,19.9000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0031__subsample_01.csv,Mango,Neelam,Neelam,Mango_0031,1,2,25.4000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0031__subsample_02.csv,Mango,Neelam,Neelam,Mango_0031,2,2,26.7000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0032__subsample_01.csv,Mango,Neelam,Neelam,Mango_0032,1,1,25.5000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0032__subsample_02.csv,Mango,Neelam,Neelam,Mango_0032,2,1,24.6000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0033__subsample_01.csv,Mango,Neelam,Neelam,Mango_0033,1,5,27.7000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0033__subsample_02.csv,Mango,Neelam,Neelam,Mango_0033,2,5,27.3000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0034__subsample_01.csv,Mango,Neelam,Neelam,Mango_0034,1,4,26.2000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0034__subsample_02.csv,Mango,Neelam,Neelam,Mango_0034,2,4,22.8000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0035__subsample_01.csv,Mango,Neelam,Neelam,Mango_0035,1,3,26.9000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0035__subsample_02.csv,Mango,Neelam,Neelam,Mango_0035,2,3,27.7000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0036__subsample_01.csv,Mango,Neelam,Neelam,Mango_0036,1,1,28.8000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0036__subsample_02.csv,Mango,Neelam,Neelam,Mango_0036,2,1,29.1000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0037__subsample_01.csv,Mango,Neelam,Neelam,Mango_0037,1,3,25.4000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0037__subsample_02.csv,Mango,Neelam,Neelam,Mango_0037,2,3,26.6000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0038__subsample_01.csv,Mango,Neelam,Neelam,Mango_0038,1,3,27.1000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0038__subsample_02.csv,Mango,Neelam,Neelam,Mango_0038,2,3,26.5000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0039__subsample_01.csv,Mango,Neelam,Neelam,Mango_0039,1,2,24.1000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0039__subsample_02.csv,Mango,Neelam,Neelam,Mango_0039,2,2,22.1000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0040__subsample_01.csv,Mango,Neelam,Neelam,Mango_0040,1,3,28.8000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0040__subsample_02.csv,Mango,Neelam,Neelam,Mango_0040,2,3,29.8000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0041__subsample_01.csv,Mango,Neelam,Neelam,Mango_0041,1,2,18.9000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0041__subsample_02.csv,Mango,Neelam,Neelam,Mango_0041,2,2,18.8000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0042__subsample_01.csv,Mango,Neelam,Neelam,Mango_0042,1,1,26.1000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0042__subsample_02.csv,Mango,Neelam,Neelam,Mango_0042,2,1,30.1000,20.7953,25.4143,spectral_qc_pass
+Mango/Neelam__fruit_0043__subsample_01.csv,Mango,Neelam,Neelam,Mango_0043,1,5,24.5000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0043__subsample_02.csv,Mango,Neelam,Neelam,Mango_0043,2,5,25.0000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0044__subsample_01.csv,Mango,Neelam,Neelam,Mango_0044,1,5,25.3000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0044__subsample_02.csv,Mango,Neelam,Neelam,Mango_0044,2,5,26.7000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0045__subsample_01.csv,Mango,Neelam,Neelam,Mango_0045,1,4,27.3000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0045__subsample_02.csv,Mango,Neelam,Neelam,Mango_0045,2,4,24.8000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0046__subsample_01.csv,Mango,Neelam,Neelam,Mango_0046,1,4,28.4000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0046__subsample_02.csv,Mango,Neelam,Neelam,Mango_0046,2,4,29.5000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0047__subsample_01.csv,Mango,Neelam,Neelam,Mango_0047,1,3,25.8000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0047__subsample_02.csv,Mango,Neelam,Neelam,Mango_0047,2,3,25.1000,20.6428,25.3961,spectral_qc_pass
+Mango/Neelam__fruit_0048__subsample_01.csv,Mango,Neelam,Neelam,Mango_0048,1,2,26.1200,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0048__subsample_02.csv,Mango,Neelam,Neelam,Mango_0048,2,2,26.3000,21.1609,26.1579,spectral_qc_pass
+Mango/Neelam__fruit_0049__subsample_01.csv,Mango,Neelam,Neelam,Mango_0049,1,4,25.9000,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0049__subsample_02.csv,Mango,Neelam,Neelam,Mango_0049,2,4,26.8800,21.0135,25.8179,spectral_qc_pass
+Mango/Neelam__fruit_0050__subsample_01.csv,Mango,Neelam,Neelam,Mango_0050,1,5,27.3000,20.8534,25.6791,spectral_qc_pass
+Mango/Neelam__fruit_0050__subsample_02.csv,Mango,Neelam,Neelam,Mango_0050,2,5,27.9000,20.8534,25.6791,spectral_qc_pass
+Mango/Totapuri__fruit_0004__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0004,1,1,17.1300,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0004__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0004,2,1,15.5600,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0005__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0005,1,3,19.1900,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0005__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0005,2,3,18.9500,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0006__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0006,1,2,20.5200,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0006__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0006,2,2,21.4600,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0007__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0007,1,1,18.6000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0007__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0007,2,1,18.8000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0008__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0008,1,4,16.6000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0008__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0008,2,4,16.7000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0009__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0009,1,4,17.8000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0009__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0009,2,4,18.3000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0010__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0010,1,2,16.5000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0010__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0010,2,2,15.1000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0011__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0011,1,5,20.1000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0011__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0011,2,5,19.2000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0011__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0011,3,5,18.7000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0012__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0012,1,4,15.4000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0012__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0012,2,4,14.8000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0013__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0013,1,5,16.7000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0013__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0013,2,5,16.5000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0014__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0014,1,3,13.9000,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0014__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0014,2,3,14.9000,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0015__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0015,1,2,16.7000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0015__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0015,2,2,13.6000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0015__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0015,3,2,15.0000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0016__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0016,1,5,18.2000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0016__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0016,2,5,19.2000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0017__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0017,1,1,15.3000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0017__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0017,2,1,15.1000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0018__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0018,1,4,14.5000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0018__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0018,2,4,14.1000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0018__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0018,3,4,13.4000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0019__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0019,1,1,19.1000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0019__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0019,2,1,19.7000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0019__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0019,3,1,21.4000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0020__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0020,1,2,16.5000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0020__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0020,2,2,17.4000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0020__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0020,3,2,15.7000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0021__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0021,1,1,10.9000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0021__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0021,2,1,12.8000,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0022__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0022,1,3,17.3000,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0022__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0022,2,3,17.7000,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0023__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0023,1,3,15.4000,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0023__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0023,2,3,17.3000,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0023__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0023,3,3,17.6000,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0024__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0024,1,2,14.6000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0024__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0024,2,2,13.1000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0024__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0024,3,2,13.0000,21.1609,16.8778,spectral_qc_pass
+Mango/Totapuri__fruit_0025__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0025,1,4,14.6000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0025__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0025,2,4,14.7000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0025__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0025,3,4,16.4000,21.0135,16.9778,spectral_qc_pass
+Mango/Totapuri__fruit_0026__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0026,1,5,16.5000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0026__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0026,2,5,16.7000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0026__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0026,3,5,15.4000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0051__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0051,1,3,20.3800,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0051__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0051,2,3,19.9300,20.6428,16.5420,spectral_qc_pass
+Mango/Totapuri__fruit_0052__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0052,1,1,18.1200,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0052__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0052,2,1,17.9500,20.7953,16.6476,spectral_qc_pass
+Mango/Totapuri__fruit_0053__subsample_01.csv,Mango,Totapuri,Totapuri,Mango_0053,1,5,16.6000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0053__subsample_02.csv,Mango,Totapuri,Totapuri,Mango_0053,2,5,15.9000,20.8534,16.5202,spectral_qc_pass
+Mango/Totapuri__fruit_0053__subsample_03.csv,Mango,Totapuri,Totapuri,Mango_0053,3,5,17.0000,20.8534,16.5202,spectral_qc_pass

@@ -1,0 +1,19 @@
+# Course dataset: not redistributed
+organized_fruit_csvs-2/
+data/
+*.csv.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# LaTeX build files (report is compiled on Overleaf)
+*.aux
+*.log
+*.out
+*.synctex.gz

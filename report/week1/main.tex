@@ -1,0 +1,263 @@
+\documentclass{article}
+
+% NeurIPS 2026 style (from the course's Overleaf template). The "preprint"
+% option shows the author name and removes line numbers.
+\usepackage[preprint]{neurips_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+% Footer text on the first page.
+\makeatletter
+\providecommand{\@noticestring}{}
+\renewcommand{\@noticestring}{DA5410 weekly progress report, week of 23--29 November 2026.}
+\makeatother
+
+\newcommand{\bx}{\ensuremath{^\circ}Bx}
+\newcommand{\AW}{\ensuremath{A^{(W)}}}
+
+\title{Predicting Fruit Brix from Multispectral Readings:\\
+Week 1 Progress Report (23--29 November 2026)}
+
+\author{%
+  A Nidhi Uday \\
+  Roll no.\ DA26C001 \\
+  Indian Institute of Technology Madras \\
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+I built and audited the data pipeline for predicting guava and mango Brix
+(\bx{}) from 18-channel spectra and fitted a first spectral model. Rule-based
+quality checks removed two faulty acquisition sessions (34 of 442 files).
+Under fruit-grouped nested cross-validation, PLS on white-referenced
+absorbance beats the fruit-mean baseline (RMSE 1.89 vs.\ 2.24\,\bx{} for
+guava, 3.02 vs.\ 5.16 for mango) but not the variety-mean baseline (1.65,
+2.60): so far, the spectra mainly identify the variety.
+\end{abstract}
+
+\section{Introduction}
+
+Visible/near-infrared spectroscopy is an established non-destructive way to
+estimate fruit sugar content \citep{nicolai2007}. This week covers steps 1--2
+of the brief (auditable table, baselines), fixes the validation design
+(step 4) and reports a first PLS model (step 3). Code that regenerates every
+number and figure, with all outputs and held-out predictions:
+\textcolor{red}{\textbf{[add GitHub link]}}.
+
+\section{Data audit}
+
+Each subsample CSV was averaged into one 18-channel spectrum (eq.~1), with
+channels in wavelength order (410--940\,nm; this is the CSV column order, not
+alphabetical). Counts match the brief exactly (Table~\ref{tab:data}). Fruit
+numbers restart for mango (53 occur in both folders), so fruits are keyed by
+fruit type plus number. All files have 30 readings except one Neelam file
+with 10 (kept); Brix is constant within every file and plausible throughout;
+no intensities are missing and no files are duplicated. 661 readings in 46
+files repeat the previous reading exactly and are kept, since within-file
+variation is tiny (median CV 0.26\%). The only zeros are 27 readings at
+485\,nm in the Indian guava files. Brix differs between sides of the same
+fruit in 206 of 212 fruits (median range 0.5\,\bx{}), so the target is per
+side. One white scan (1 Aug, device~1) is labelled ``Dark'' in its
+\texttt{variant} field, but its intensities confirm a white scan.
+
+\begin{table}[!hb]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{minipage}[t]{0.53\linewidth}
+    \centering
+    \caption{Data by variety (Brix in \bx{}). QC-pass files are kept for
+    spectral models. * = uncertain small group.}
+    \label{tab:data}
+    \begin{tabular}{lrrrc}
+      \toprule
+      Variety & Fruits & Files & QC-pass & Brix mean $\pm$ SD \\
+      \midrule
+      Red guava    & 67 & 136 & 122 & $9.48 \pm 1.22$  \\
+      White guava  & 85 & 170 & 156 & $12.55 \pm 1.82$ \\
+      Thai guava*  & 4  & 11  & 5   & $8.09 \pm 0.93$  \\
+      White*       & 3  & 7   & 7   & $10.67 \pm 0.57$ \\
+      Indian*      & 1  & 2   & 0   & $6.25 \pm 0.35$  \\
+      Neelam       & 27 & 54  & 54  & $25.69 \pm 2.80$ \\
+      Totapuri     & 26 & 62  & 62  & $16.71 \pm 2.26$ \\
+      \midrule
+      Total        & 213 & 442 & 406 & \\
+      \bottomrule
+    \end{tabular}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.44\linewidth}
+    \centering
+    \caption{Reference matching by collection period. Gap = days from the
+    matched white scan to the subsample.}
+    \label{tab:match}
+    \begin{tabular}{llrl}
+      \toprule
+      Scan dates & Fruit & Files & Gap (d) \\
+      \midrule
+      30 Jul      & Indian guava & 2   & no white \\
+      1--13 Aug   & Mango        & 116 & 0.00--0.15 \\
+      9 Sep       & Guava        & 28  & 0.01--0.03 \\
+      10 Sep      & Guava        & 9   & 0.83--0.85 \\
+      24--28 Sep  & Guava        & 287 & 14.8--19.1 \\
+      \bottomrule
+    \end{tabular}
+  \end{minipage}
+\end{table}
+
+\section{Reference matching and spectral preparation}
+
+\textbf{Matching rule (fixed before modelling).} Each subsample uses the
+latest white (and dark) scan with the same \texttt{device\_id} and
+\texttt{channel\_id} taken at or before its first reading, with no fallback
+to another device (Table~\ref{tab:match}; per-file references and gaps are in
+the sample table). The main guava collection (287 files) relies on a white
+taken 15--19 days earlier, while a device's whites vary between dates by a
+median per-channel CV of 2--4\% (up to 6\%): a calibration risk. Device~2's
+white is 4--56\% brighter than device~1's, so raw intensities are not
+comparable across devices.
+
+\textbf{Features.} The primary feature is $\AW=-\log_{10}(\bar I/\bar W)$
+(eq.~2). Eq.~3 is invalid ($\bar I-\bar D\le 0$) in 161 of the 406 QC-pass
+files, mostly at 410\,nm, so it will only be a comparison (without 410\,nm).
+Figure~\ref{fig:spectra} shows representative spectra.
+
+\textbf{Quality control.} Two rules were fixed before any model was fitted
+(Figure~\ref{fig:qc}a). \emph{Below dark} (at least half the channels at or
+below the matched dark scan) flags 26 files, 13 whole fruits, from device~2
+on 25 Sep, 11:17--12:27: about 30$\times$ darker than any other file, while
+the device reads normally later that day. \emph{Brighter than white} (at
+least 6 of the 11 visible channels with $\AW<0$) flags 8 files from 4 fruits,
+including 2 of the 4 Thai guavas, on device~1 on 10 Sep: visible channels
+are 2--15$\times$ the usual guava level while near-infrared is normal,
+suggesting stray light. Flagged files stay in the table but are excluded from
+spectral models, leaving 406 files from 197 fruits. After QC, 1{,}260 of
+7{,}308 \AW{} values are negative, 99.8\% of them at 730--940\,nm, including
+mango with same-day whites; as the brief asks, they are kept unchanged.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/fig1_spectra.pdf}
+  \caption{Representative spectra: for each main variety, the QC-pass files
+  at the 10th, 50th and 90th percentile of Brix. Left: raw intensity. Right:
+  white-referenced absorbance, near or below zero beyond 730\,nm. Each line
+  is one file, so differences between lines mix Brix with fruit-to-fruit
+  variation.}
+  \label{fig:spectra}
+\end{figure}
+
+\section{Validation design}
+
+Fruits, not files, are split into five outer folds per fruit type
+(\texttt{StratifiedGroupKFold}: grouped by fruit, stratified by variety, seed
+2026), giving 32 guava and 10--11 mango fruits per fold; the assignment is
+saved and reused by every model. Every model choice is made by a 5-fold
+\texttt{GroupKFold} inside the training fruits only. Outer scores are never
+used for selection, which would bias them optimistically \citep{varma2006}.
+
+\section{Results: baselines and a first PLS model}
+
+The baselines predict the training split's mean Brix for the fruit type
+(\emph{fruit mean}) or the harmonised variety (\emph{variety mean}). PLS
+\citep{wold2001} with autoscaling, fitted with scikit-learn
+\citep{pedregosa2011}, used 3--10 components on \AW{} (Table~\ref{tab:results},
+Figure~\ref{fig:qc}b).
+
+\begin{table}[t]
+  \caption{Out-of-fold results on the 406 QC-pass files (\bx{}). Left:
+  pooled over the varieties of each fruit type. Right: RMSE within each main
+  variety, from the same held-out predictions.}
+  \label{tab:results}
+  \centering
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{lrrrrrrrrrr}
+    \toprule
+    & \multicolumn{3}{c}{Guava (pooled)} & \multicolumn{3}{c}{Mango (pooled)}
+    & \multicolumn{4}{c}{Within-variety RMSE} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-11}
+    Model & RMSE & MAE & $R^2$ & RMSE & MAE & $R^2$ & Red g. & White g. & Neelam & Totap. \\
+    \midrule
+    Fruit mean    & 2.24 & 1.87 & 0.00 & 5.16 & 4.63 & $-0.01$ & 2.09 & 2.35 & 5.57 & 4.77 \\
+    Variety mean  & 1.65 & 1.28 & 0.45 & 2.60 & 2.02 & 0.74 & 1.25 & 1.89 & 2.90 & 2.31 \\
+    PLS, raw      & 1.97 & 1.47 & 0.22 & 3.09 & 2.45 & 0.64 & 1.78 & 2.14 & 3.48 & 2.70 \\
+    PLS, \AW{}    & 1.89 & 1.41 & 0.28 & 3.02 & 2.45 & 0.65 & 1.62 & 2.10 & 3.23 & 2.83 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/fig2_qc_and_pls.pdf}
+  \caption{(a) Sum of the 18 raw intensities per file by collection date
+  (device~1 left of each tick, device~2 right), showing the two sessions
+  removed by the QC rules. (b) Held-out PLS predictions on \AW{}: points
+  cluster by variety, and within a variety they barely follow the diagonal.}
+  \label{fig:qc}
+\end{figure}
+
+Variety alone explains 74\% of mango variance (Neelam 25.7 vs.\ Totapuri
+16.7\,\bx{}), so a pooled $R^2$ is misleading. PLS beats the fruit mean, so
+the spectra carry information, but not the variety mean, and its
+within-variety $R^2$ is negative for every main variety: within a variety its
+predictions correlate only weakly with Brix ($r=0.28$ Red guava, 0.09 White
+guava, 0.25 Neelam, 0.36 Totapuri) yet spread as widely as the measured
+values. Pooled, \AW{} is slightly better than raw intensity. The three
+\emph{White} fruits, all scanned on device~2 on 9 Sep, average 1.8\,\bx{}
+below the White-guava mean and stay marked as uncertain.
+
+\section{Risks and plan for next week}
+
+\textbf{Risks.} Collection period is confounded with fruit type (mango in
+August with same-day whites, most guava in late September with a 15--19 day
+old white); side-to-side Brix variation limits achievable error; Thai guava,
+White and Indian are too small for reliable per-variety numbers.
+
+\textbf{Plan (30 Nov -- 6 Dec).} Compare PLS with PCR, ridge, kernel ridge
+and tree ensembles in the same nested design, with preprocessing and feature
+set chosen in the inner loop; add within-variety and spectra-plus-variety
+models (reported separately); residuals by variety, date and device.
+
+\begin{thebibliography}{4}
+\small
+
+\bibitem[Nicola{\"\i} et~al.(2007)]{nicolai2007}
+B.~M. Nicola{\"\i}, K.~Beullens, E.~Bobelyn, A.~Peirs, W.~Saeys, K.~I. Theron,
+and J.~Lammertyn.
+\newblock Nondestructive measurement of fruit and vegetable quality by means of
+  {NIR} spectroscopy: A review.
+\newblock \emph{Postharvest Biology and Technology}, 46(2):99--118, 2007.
+
+\bibitem[Pedregosa et~al.(2011)]{pedregosa2011}
+F.~Pedregosa, G.~Varoquaux, A.~Gramfort, V.~Michel, B.~Thirion, O.~Grisel,
+M.~Blondel, P.~Prettenhofer, R.~Weiss, V.~Dubourg, et~al.
+\newblock Scikit-learn: Machine learning in {P}ython.
+\newblock \emph{Journal of Machine Learning Research}, 12:2825--2830, 2011.
+
+\bibitem[Varma and Simon(2006)]{varma2006}
+S.~Varma and R.~Simon.
+\newblock Bias in error estimation when using cross-validation for model
+  selection.
+\newblock \emph{BMC Bioinformatics}, 7:91, 2006.
+
+\bibitem[Wold et~al.(2001)]{wold2001}
+S.~Wold, M.~Sj{\"o}str{\"o}m, and L.~Eriksson.
+\newblock {PLS}-regression: a basic tool of chemometrics.
+\newblock \emph{Chemometrics and Intelligent Laboratory Systems},
+  58(2):109--130, 2001.
+
+\end{thebibliography}
+
+\end{document}

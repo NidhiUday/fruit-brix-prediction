@@ -1,0 +1,17 @@
+model,fruit,level,group,n_files,n_fruits,rmse,mae,r2,fold_rmse_mean,fold_rmse_sd,uncertain
+pls_absW,Guava,fruit,Guava,290,144,1.8890,1.4134,0.2835,1.8572,0.3875,False
+pls_absW,Guava,variety,Red guava,122,61,1.6220,1.2683,-0.7152,,,False
+pls_absW,Guava,variety,White guava,156,78,2.1000,1.5432,-0.2770,,,False
+pls_absW,Guava,variety,Thai guava,5,2,1.8330,1.5610,-2.9140,,,True
+pls_absW,Guava,variety,White,7,3,1.1375,0.9441,-3.6827,,,True
+pls_absW,Mango,fruit,Mango,116,53,3.0213,2.4495,0.6531,2.9591,0.5590,False
+pls_absW,Mango,variety,Neelam,54,27,3.2263,2.6566,-0.3509,,,False
+pls_absW,Mango,variety,Totapuri,62,26,2.8306,2.2690,-0.5939,,,False
+pls_raw,Guava,fruit,Guava,290,144,1.9730,1.4653,0.2184,1.9309,0.3910,False
+pls_raw,Guava,variety,Red guava,122,61,1.7782,1.3501,-1.0614,,,False
+pls_raw,Guava,variety,White guava,156,78,2.1412,1.5611,-0.3276,,,False
+pls_raw,Guava,variety,Thai guava,5,2,1.6977,1.5294,-2.3577,,,True
+pls_raw,Guava,variety,White,7,3,1.3901,1.2922,-5.9930,,,True
+pls_raw,Mango,fruit,Mango,116,53,3.0890,2.4484,0.6374,3.0307,0.6081,False
+pls_raw,Mango,variety,Neelam,54,27,3.4797,2.8642,-0.5714,,,False
+pls_raw,Mango,variety,Totapuri,62,26,2.7032,2.0862,-0.4536,,,False

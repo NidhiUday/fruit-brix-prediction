@@ -1,0 +1,35 @@
+subset,model,fruit,level,group,n_files,n_fruits,rmse,mae,r2,fold_rmse_mean,fold_rmse_sd,uncertain
+all_files,fruit_mean,Guava,fruit,Guava,326,160,2.2437,1.8649,-0.0044,2.2285,0.2953,False
+all_files,fruit_mean,Guava,variety,Red guava,136,67,1.9807,1.6597,-1.6363,,,False
+all_files,fruit_mean,Guava,variety,White guava,170,85,2.3688,1.9783,-0.7029,,,False
+all_files,fruit_mean,Guava,variety,Thai guava,11,4,3.0606,2.9255,-10.8588,,,True
+all_files,fruit_mean,Guava,variety,White,7,3,0.6360,0.5695,-0.4637,,,True
+all_files,fruit_mean,Guava,variety,Indian,2,1,4.8891,4.8827,-381.4521,,,True
+all_files,fruit_mean,Mango,fruit,Mango,116,53,5.1578,4.6253,-0.0109,5.1425,0.4504,False
+all_files,fruit_mean,Mango,variety,Neelam,54,27,5.5651,5.0956,-3.0193,,,False
+all_files,fruit_mean,Mango,variety,Totapuri,62,26,4.7749,4.2157,-3.5355,,,False
+all_files,variety_mean,Guava,fruit,Guava,326,160,1.6302,1.2609,0.4698,1.6026,0.3589,False
+all_files,variety_mean,Guava,variety,Red guava,136,67,1.2282,1.0138,-0.0137,,,False
+all_files,variety_mean,Guava,variety,White guava,170,85,1.8369,1.4025,-0.0240,,,False
+all_files,variety_mean,Guava,variety,Thai guava,11,4,1.1526,1.1069,-0.6818,,,True
+all_files,variety_mean,Guava,variety,White,7,3,1.8984,1.8273,-12.0429,,,True
+all_files,variety_mean,Guava,variety,Indian,2,1,4.8891,4.8827,-381.4521,,,True
+all_files,variety_mean,Mango,fruit,Mango,116,53,2.6014,2.0162,0.7428,2.5202,0.6217,False
+all_files,variety_mean,Mango,variety,Neelam,54,27,2.9015,2.1722,-0.0926,,,False
+all_files,variety_mean,Mango,variety,Totapuri,62,26,2.3086,1.8804,-0.0602,,,False
+spectral_qc_pass,fruit_mean,Guava,fruit,Guava,290,144,2.2357,1.8669,-0.0037,2.2136,0.3114,False
+spectral_qc_pass,fruit_mean,Guava,variety,Red guava,122,61,2.0853,1.7642,-1.8351,,,False
+spectral_qc_pass,fruit_mean,Guava,variety,White guava,156,78,2.3519,1.9632,-0.6017,,,False
+spectral_qc_pass,fruit_mean,Guava,variety,Thai guava,5,2,3.2406,3.1048,-11.2338,,,True
+spectral_qc_pass,fruit_mean,Guava,variety,White,7,3,0.7208,0.6279,-0.8802,,,True
+spectral_qc_pass,fruit_mean,Mango,fruit,Mango,116,53,5.1578,4.6253,-0.0109,5.1425,0.4504,False
+spectral_qc_pass,fruit_mean,Mango,variety,Neelam,54,27,5.5651,5.0956,-3.0193,,,False
+spectral_qc_pass,fruit_mean,Mango,variety,Totapuri,62,26,4.7749,4.2157,-3.5355,,,False
+spectral_qc_pass,variety_mean,Guava,fruit,Guava,290,144,1.6482,1.2789,0.4545,1.6272,0.3029,False
+spectral_qc_pass,variety_mean,Guava,variety,Red guava,122,61,1.2495,1.0240,-0.0179,,,False
+spectral_qc_pass,variety_mean,Guava,variety,White guava,156,78,1.8856,1.4352,-0.0296,,,False
+spectral_qc_pass,variety_mean,Guava,variety,Thai guava,5,2,1.8348,1.8167,-2.9220,,,True
+spectral_qc_pass,variety_mean,Guava,variety,White,7,3,1.9205,1.8512,-12.3478,,,True
+spectral_qc_pass,variety_mean,Mango,fruit,Mango,116,53,2.6014,2.0162,0.7428,2.5202,0.6217,False
+spectral_qc_pass,variety_mean,Mango,variety,Neelam,54,27,2.9015,2.1722,-0.0926,,,False
+spectral_qc_pass,variety_mean,Mango,variety,Totapuri,62,26,2.3086,1.8804,-0.0602,,,False
