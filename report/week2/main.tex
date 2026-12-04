@@ -1,0 +1,285 @@
+\documentclass{article}
+
+% NeurIPS 2026 style (from the course's Overleaf template). The "preprint"
+% option shows the author name and removes line numbers.
+\usepackage[preprint]{neurips_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+% Footer text on the first page.
+\makeatletter
+\providecommand{\@noticestring}{}
+\renewcommand{\@noticestring}{DA5410 weekly progress report, week of 30 November -- 6 December 2026.}
+\makeatother
+
+\newcommand{\bx}{\ensuremath{^\circ}Bx}
+\newcommand{\AW}{\ensuremath{A^{(W)}}}
+\newcommand{\ADW}{\ensuremath{A^{(DW)}}}
+
+\title{Predicting Fruit Brix from Multispectral Readings:\\
+Week 2 Progress Report (30 November -- 6 December 2026)}
+
+\author{%
+  A Nidhi Uday \\
+  Roll no.\ DA26C001 \\
+  Indian Institute of Technology Madras \\
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+I compared seven model families under the week~1 fruit-grouped nested
+cross-validation, with feature set, preprocessing and hyperparameters chosen
+inside the training fruits (800 configurations per setting, about 160{,}000
+inner fits). From spectra alone, every family is worse than predicting the
+variety mean. Given the variety, the model picked by inner cross-validation
+only matches that baseline (one model per variety: guava 1.65 vs.\
+1.65\,\bx{}, mango 2.67 vs.\ 2.60; every bootstrap interval contains zero).
+So far, the spectra add little Brix information beyond the variety.
+\end{abstract}
+
+\section{Introduction}
+
+Week~1 found that PLS on white-referenced absorbance (\AW{}) beats the
+fruit-mean baseline but not the variety-mean baseline. This week asks whether
+another model, feature set or preprocessing changes that, and whether using
+the variety helps. Data (406 files, 197 fruits), QC rules and outer folds are
+unchanged from week~1. Code and all held-out predictions:
+\url{https://github.com/NidhiUday/fruit-brix-prediction}.
+
+\section{Model search}
+
+\textbf{Families and features.} PLS \citep{wold2001}, PCR, ridge, RBF kernel
+ridge, RBF support vector regression (SVR), random forest
+\citep{breiman2001} and gradient boosting \citep{friedman2001}, all in
+scikit-learn \citep{pedregosa2011} (Table~\ref{tab:search}). Each family is
+searched jointly over four feature sets (raw intensity, $\log_{10}$ raw,
+\AW{}, and \ADW{} (eq.~3) without 410\,nm, where it is mostly undefined),
+each with or without SNV \citep{barnes1989}; features are then standardised.
+The 41 missing \ADW{} values are filled with training-fold medians.
+
+\textbf{Settings} (reported separately). (i)~\emph{Spectra only}: one model
+per fruit type. (ii)~\emph{Spectra + variety}: the same with one-hot variety
+indicators. (iii)~\emph{Within-variety}: one model per main variety on
+spectra only; Thai guava (5 files, 2 fruits) is too small for its own model
+and gets its training variety mean. White is merged into White guava.
+
+\textbf{Selection and uncertainty.} In each outer training split, a 5-fold
+\texttt{GroupKFold} over the training fruits picks each family's
+configuration, and the family with the lowest inner RMSE becomes the
+\emph{Selected} model, whose outer score is the honest estimate for the whole
+search. Per-family outer scores (Figure~\ref{fig:delta}) are descriptive:
+picking the best afterwards would reuse the test folds \citep{varma2006}.
+Intervals for $\Delta\mathrm{RMSE}=\mathrm{RMSE}(\text{model})-
+\mathrm{RMSE}(\text{variety mean})$, on identical files, come from 2{,}000
+resamples of whole fruits \citep[cluster bootstrap;][]{field2007}.
+
+\begin{table}[!hb]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{minipage}[t]{0.52\linewidth}
+    \centering
+    \caption{Search space per setting. Each grid is crossed with 4 feature
+    sets $\times$ SNV on/off. Forests use 200 trees, boosting 300.}
+    \label{tab:search}
+    \begin{tabular}{llr}
+      \toprule
+      Family & Hyperparameters & Configs \\
+      \midrule
+      PLS               & components 1--15                  & 120 \\
+      PCR               & components 1--17                  & 136 \\
+      Ridge             & $\alpha$: 13 values, $10^{-3}$--$10^{3}$ & 104 \\
+      Kernel ridge      & $\alpha$ (4) $\times$ $\gamma$ (5) & 160 \\
+      SVR               & $C$ (3) $\times$ $\epsilon$ (2) $\times$ $\gamma$ (3) & 144 \\
+      Random forest     & max.\ features (3) $\times$ min.\ leaf (3) & 72 \\
+      Gradient boosting & rate (2) $\times$ depth (2) $\times$ min.\ leaf (2) & 64 \\
+      \midrule
+      Total             &                                   & 800 \\
+      \bottomrule
+    \end{tabular}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.45\linewidth}
+    \centering
+    \caption{$\Delta$RMSE of the Selected model vs.\ the variety mean
+    (\bx{}), pooled, with 95\% fruit-cluster bootstrap intervals. Below 0
+    would mean better than the baseline.}
+    \label{tab:boot}
+    \begin{tabular}{lcc}
+      \toprule
+      Setting & Guava & Mango \\
+      \midrule
+      Spectra only    & $+0.53$ & $+0.60$ \\
+                      & {\scriptsize[0.26, 0.82]} & {\scriptsize[0.15, 1.10]} \\
+      Spectra + variety & $+0.07$ & $+0.14$ \\
+                      & {\scriptsize[$-0.11$, 0.33]} & {\scriptsize[$-0.08$, 0.34]} \\
+      Within-variety  & $0.00$ & $+0.07$ \\
+                      & {\scriptsize[$-0.10$, 0.13]} & {\scriptsize[$-0.16$, 0.31]} \\
+      \bottomrule
+    \end{tabular}
+  \end{minipage}
+\end{table}
+
+\section{Results}
+
+\textbf{Spectra alone lose to the variety label.} Inferring the variety from
+the spectra, all seven families are worse than the variety mean: pooled
+$\Delta$RMSE is $+0.20$ to $+0.45$\,\bx{} for guava and $+0.40$ to $+1.32$
+for mango, every interval above zero (Figure~\ref{fig:delta},
+Table~\ref{tab:boot}).
+
+\textbf{Given the variety, nothing reliably beats it.} With variety
+indicators or per-variety models, pooled $\Delta$RMSE ranges from $-0.10$ to
+$+0.30$\,\bx{} across families, and every Selected interval contains zero
+(full metrics in Table~\ref{tab:results}).
+Only 4 of 126 family-level intervals lie below zero (random forest for White
+guava and guava pooled, $-0.10$ to $-0.17$\,\bx{}; PLS with variety for
+Totapuri, $-0.25$): about the rate expected by chance, and inner CV did not
+pick these models consistently.
+
+\textbf{Selection is unstable and optimistic.} Families differ in inner RMSE
+by only 0.10--0.53\,\bx{} on average, so the chosen family changes between
+folds (SVR in 18 of 40 fits, PCR and random forest 7 each, gradient boosting
+5, others 3), and no preprocessing dominates (\AW{} 17, $\log$ raw 9, raw 8,
+\ADW{} 6; SNV 22). In all eight units the chosen model's inner RMSE is
+0.16--0.51\,\bx{} below its outer RMSE: the optimism nested CV keeps out of
+the reported numbers, and why Selected can trail most single families.
+
+\begin{table}[t]
+  \caption{Out-of-fold results on the 406 QC-pass files (\bx{}). Selected =
+  family and configuration chosen by inner CV in each outer fold. Right:
+  RMSE within each main variety, from the same predictions, using harmonised
+  varieties (week~1 grouped White separately, so White-guava values differ
+  slightly from week~1).}
+  \label{tab:results}
+  \centering
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{lrrrrrrrrrr}
+    \toprule
+    & \multicolumn{3}{c}{Guava (pooled)} & \multicolumn{3}{c}{Mango (pooled)}
+    & \multicolumn{4}{c}{Within-variety RMSE} \\
+    \cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-11}
+    Model & RMSE & MAE & $R^2$ & RMSE & MAE & $R^2$ & Red g. & White g. & Neelam & Totap. \\
+    \midrule
+    Fruit mean               & 2.24 & 1.87 & 0.00 & 5.16 & 4.63 & $-0.01$ & 2.09 & 2.31 & 5.57 & 4.77 \\
+    Variety mean             & 1.65 & 1.28 & 0.45 & 2.60 & 2.02 & 0.74 & 1.25 & 1.89 & 2.90 & 2.31 \\
+    PLS, \AW{} (week 1)      & 1.89 & 1.41 & 0.28 & 3.02 & 2.45 & 0.65 & 1.62 & 2.07 & 3.23 & 2.83 \\
+    \midrule
+    Selected: spectra only   & 2.18 & 1.61 & 0.05 & 3.20 & 2.51 & 0.61 & 1.91 & 2.36 & 3.61 & 2.79 \\
+    Selected: spectra + var. & 1.72 & 1.24 & 0.40 & 2.74 & 2.16 & 0.72 & 1.32 & 1.99 & 3.08 & 2.40 \\
+    Selected: within-variety & 1.65 & 1.25 & 0.45 & 2.67 & 2.10 & 0.73 & 1.30 & 1.87 & 2.94 & 2.42 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/fig3_delta_rmse.pdf}
+  \caption{RMSE difference from the variety-mean baseline for every family
+  and the Selected model, per main variety, with 95\% fruit-cluster
+  bootstrap intervals. Points left of zero beat the baseline.}
+  \label{fig:delta}
+\end{figure}
+
+\section{Diagnostics}
+
+Figure~\ref{fig:diag} shows the spectra + variety Selected model (fixed in
+advance as the practical setting: the variety is known at scanning). Within
+a variety, predictions correlate only weakly with Brix ($r=0.14$ Red guava,
+0.23 White guava, 0.02 Neelam, 0.21 Totapuri) and stay near the variety
+mean (panel~a). Collection date explains 30\% of Totapuri and 20\% of
+White-guava Brix variance (Totapuri: 18.9\,\bx{} on 1~Aug, 15.9 on 10~Aug),
+and residuals follow it (Totapuri $-1.4$ and $+0.5$\,\bx{}): the model misses
+even batch differences. Date is confounded with device and white reference.
+The largest error, White guava fruit~80 side~1 (14.5\,\bx{}, predicted 3.7),
+is the most extreme of the 290 guava spectra ($z=15.5$ at 860\,nm) yet
+passes both QC rules; PLS, PCR and kernel ridge predict 0.9--7.3\,\bx{} for
+it, the tree ensembles 11.4--13.3. Another large error is the only file left
+from the flagged 10~Sep session (10.1\,\bx{}, predicted 4.9). Neither is
+removed after the fact; both enter the planned sensitivity checks.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/fig4_diagnostics.pdf}
+  \caption{Spectra + variety Selected model. (a) Measured and predicted
+  Brix, both relative to the variety-mean baseline: within-variety signal
+  would follow the diagonal. (b) Residuals by collection date (device~1 left
+  of each tick, device~2 right; bars are medians of groups with at least 3
+  files).}
+  \label{fig:diag}
+\end{figure}
+
+\section{Risks and plan for the mid-term (7--13 December)}
+
+\textbf{Risks.} One dataset and no external test set; date, device and
+white reference are confounded; the outer folds have now been used twice, so
+the Selected procedure stays the headline estimate.
+
+\textbf{Plan.} Test whether the conclusion holds rather than add models.
+(1)~Sensitivity analyses specified before running: drop the 10~Sep device-1
+session; flag spectral outliers with a distance rule fitted on training
+fruits only; include the QC-flagged files. (2)~Leave one collection date out
+within each variety, to measure transfer between sessions. (3)~Repeat the
+nested CV over five new fold seeds to separate fold-split noise from model
+differences, with random forest for White guava as the one hypothesis stated
+in advance. (4)~Mid-term report and presentation.
+
+\begin{thebibliography}{7}
+\small
+
+\bibitem[Barnes et~al.(1989)]{barnes1989}
+R.~J. Barnes, M.~S. Dhanoa, and S.~J. Lister.
+\newblock Standard normal variate transformation and de-trending of
+  near-infrared diffuse reflectance spectra.
+\newblock \emph{Applied Spectroscopy}, 43(5):772--777, 1989.
+
+\bibitem[Breiman(2001)]{breiman2001}
+L.~Breiman.
+\newblock Random forests.
+\newblock \emph{Machine Learning}, 45(1):5--32, 2001.
+
+\bibitem[Field and Welsh(2007)]{field2007}
+C.~A. Field and A.~H. Welsh.
+\newblock Bootstrapping clustered data.
+\newblock \emph{Journal of the Royal Statistical Society: Series B},
+  69(3):369--390, 2007.
+
+\bibitem[Friedman(2001)]{friedman2001}
+J.~H. Friedman.
+\newblock Greedy function approximation: A gradient boosting machine.
+\newblock \emph{The Annals of Statistics}, 29(5):1189--1232, 2001.
+
+\bibitem[Pedregosa et~al.(2011)]{pedregosa2011}
+F.~Pedregosa, G.~Varoquaux, A.~Gramfort, V.~Michel, B.~Thirion, O.~Grisel,
+M.~Blondel, P.~Prettenhofer, R.~Weiss, V.~Dubourg, et~al.
+\newblock Scikit-learn: Machine learning in {P}ython.
+\newblock \emph{Journal of Machine Learning Research}, 12:2825--2830, 2011.
+
+\bibitem[Varma and Simon(2006)]{varma2006}
+S.~Varma and R.~Simon.
+\newblock Bias in error estimation when using cross-validation for model
+  selection.
+\newblock \emph{BMC Bioinformatics}, 7:91, 2006.
+
+\bibitem[Wold et~al.(2001)]{wold2001}
+S.~Wold, M.~Sj{\"o}str{\"o}m, and L.~Eriksson.
+\newblock {PLS}-regression: a basic tool of chemometrics.
+\newblock \emph{Chemometrics and Intelligent Laboratory Systems},
+  58(2):109--130, 2001.
+
+\end{thebibliography}
+
+\end{document}

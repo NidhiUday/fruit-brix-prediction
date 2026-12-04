@@ -24,6 +24,8 @@ python src/01_build_sample_table.py   # sample table, reference matching, QC, da
 python src/02_baselines.py            # fruit-grouped outer folds + no-spectra baselines
 python src/03_pls.py                  # PLS with nested fruit-grouped CV
 python src/04_figures.py              # figures (reads outputs of steps 1-3)
+python src/05_model_comparison.py     # week 2: 7 model families, nested CV (~10 min on 10 cores)
+python src/06_week2_figures.py        # week 2 summary table and figures
 ```
 
 ## Pipeline (week 1)
@@ -34,6 +36,17 @@ python src/04_figures.py              # figures (reads outputs of steps 1-3)
 | 2 | `src/02_baselines.py` | Five fruit-grouped outer folds per fruit type (saved for all later models); fruit-mean and variety-mean baselines |
 | 3 | `src/03_pls.py` | PLS on raw and white-referenced features; component count chosen by inner GroupKFold on training fruits only |
 | 4 | `src/04_figures.py` | Representative spectra; intensity per file by date with QC flags; PLS actual vs. predicted |
+
+## Model comparison (week 2)
+
+| Step | Script | What it does |
+|---|---|---|
+| 5 | `src/05_model_comparison.py` | PLS, PCR, ridge, kernel ridge, SVR, random forest and gradient boosting, each searched over 4 feature sets (raw, log raw, `absW`, `absDW` without 410 nm) × SNV on/off × its own hyperparameter grid (800 configurations per setting). Three settings: spectra only, spectra + one-hot variety, one model per main variety. In every outer fold, each family's configuration and the overall *Selected* family are chosen by inner GroupKFold on training fruits only. 95% fruit-cluster bootstrap intervals for the RMSE difference from the variety-mean baseline |
+| 6 | `src/06_week2_figures.py` | Summary table; ΔRMSE forest plot; diagnostics (within-variety signal, residuals by date and device) |
+
+Result: from spectra alone every family is worse than the variety-mean
+baseline; given the variety, the Selected model matches it but does not beat
+it (every bootstrap interval contains zero).
 
 Shared code (paths, channel/wavelength map, loading, matching, metrics) is in
 `src/brix_common.py`.
@@ -72,5 +85,10 @@ Shared code (paths, channel/wavelength map, loading, matching, metrics) is in
 | `outputs/pls_predictions.csv` | Held-out PLS predictions with fruit IDs, fold numbers and chosen components |
 | `outputs/pls_metrics.csv` | PLS RMSE, MAE and R² per fruit type and per variety |
 | `outputs/pls_components.csv` | Component count chosen in each outer fold |
+| `outputs/week2_predictions.csv` | Held-out predictions of every family and the Selected model, per setting |
+| `outputs/week2_selection.csv` | Per outer fold: chosen family, its settings and the inner RMSE of every family |
+| `outputs/week2_metrics.csv` | RMSE, MAE, R² pooled and within main variety |
+| `outputs/week2_bootstrap.csv` | ΔRMSE vs. the variety-mean baseline with 95% fruit-cluster bootstrap intervals |
+| `outputs/week2_summary.csv` | Report table: baselines and every family per setting on identical files |
 | `figures/` | Figures used in the reports |
-| `report/week1/` | Week 1 progress report (NeurIPS 2026 format) |
+| `report/week1/`, `report/week2/` | Weekly progress reports (NeurIPS 2026 format) |
