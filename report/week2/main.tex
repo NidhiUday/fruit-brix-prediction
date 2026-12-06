@@ -192,7 +192,7 @@ numbers.
 
 \begin{figure}[!tb]
   \centering
-  \includegraphics[width=0.82\linewidth]{fig3_delta_rmse.pdf}
+  \includegraphics[width=0.78\linewidth]{fig3_delta_rmse.pdf}
   \caption{RMSE difference from the variety-mean baseline for every family
   and the Selected model, per main variety, with 95\% fruit-cluster
   bootstrap intervals. Points left of zero beat the baseline.}
@@ -216,26 +216,25 @@ Neither is removed after the fact; both enter the planned sensitivity checks.
 
 \begin{figure}[!tb]
   \centering
-  \includegraphics[width=0.82\linewidth]{fig4_diagnostics.pdf}
+  \includegraphics[width=0.78\linewidth]{fig4_diagnostics.pdf}
   \caption{Spectra + variety Selected model. (a) Brix relative to the
-  variety-mean baseline; within-variety signal would follow the diagonal.
-  (b) Residuals by date (device~1 left of each tick, device~2 right; bars:
-  medians of groups with $\geq 3$ files).}
+  variety mean; signal would follow the diagonal. (b) Residuals by date
+  (device~1 left, device~2 right; bars: medians).}
   \label{fig:diag}
 \end{figure}
 
 \section{Risks and plan for the mid-term (7--13 December)}
 
 \textbf{Risks.} One dataset, no external test set; date, device and white
-reference are confounded; the outer folds have been used twice, so the
-Selected estimate stays the headline.
+reference are confounded; outer folds used twice, so Selected stays the
+headline.
 
 \textbf{Plan.} Test whether the conclusion holds rather than add models:
 (1)~sensitivity analyses fixed before running (drop the 10~Sep device-1
 session; an outlier rule fitted on training fruits; include QC-flagged
 files); (2)~leave one collection date out within each variety; (3)~nested CV
 over five new fold seeds, with random forest for White guava as the one
-pre-stated hypothesis; (4)~mid-term report and presentation.
+pre-stated hypothesis; (4)~mid-term report and talk.
 
 \begin{thebibliography}{7}
 \small
