@@ -15,6 +15,7 @@
 \usepackage{microtype}
 \usepackage{xcolor}
 \usepackage{graphicx}
+\usepackage{adjustbox}  % shrinks a table only if it is wider than the column
 
 % Footer text on the first page.
 \makeatletter
@@ -93,23 +94,26 @@ resamples of whole fruits \citep[cluster bootstrap;][]{field2007}.
   \begin{minipage}[t]{0.52\linewidth}
     \centering
     \caption{Search space per setting. Each grid is crossed with 4 feature
-    sets $\times$ SNV on/off. Forests use 200 trees, boosting 300.}
+    sets $\times$ SNV on/off; $N$ = configurations. Forests use 200 trees,
+    boosting 300.}
     \label{tab:search}
+    \begin{adjustbox}{max width=\linewidth}
     \begin{tabular}{llr}
       \toprule
-      Family & Hyperparameters & Configs \\
+      Family & Hyperparameter grid & $N$ \\
       \midrule
       PLS               & components 1--15                  & 120 \\
       PCR               & components 1--17                  & 136 \\
-      Ridge             & $\alpha$: 13 values, $10^{-3}$--$10^{3}$ & 104 \\
+      Ridge             & $\alpha$ (13), $10^{-3}$--$10^{3}$ & 104 \\
       Kernel ridge      & $\alpha$ (4) $\times$ $\gamma$ (5) & 160 \\
       SVR               & $C$ (3) $\times$ $\epsilon$ (2) $\times$ $\gamma$ (3) & 144 \\
-      Random forest     & max.\ features (3) $\times$ min.\ leaf (3) & 72 \\
-      Gradient boosting & rate (2) $\times$ depth (2) $\times$ min.\ leaf (2) & 64 \\
+      Random forest     & features (3) $\times$ leaf size (3) & 72 \\
+      Gradient boosting & rate (2) $\times$ depth (2) $\times$ leaf (2) & 64 \\
       \midrule
       Total             &                                   & 800 \\
       \bottomrule
     \end{tabular}
+    \end{adjustbox}
   \end{minipage}\hfill
   \begin{minipage}[t]{0.45\linewidth}
     \centering
@@ -117,6 +121,7 @@ resamples of whole fruits \citep[cluster bootstrap;][]{field2007}.
     (\bx{}), pooled, with 95\% fruit-cluster bootstrap intervals. Below 0
     would mean better than the baseline.}
     \label{tab:boot}
+    \begin{adjustbox}{max width=\linewidth}
     \begin{tabular}{lcc}
       \toprule
       Setting & Guava & Mango \\
@@ -129,6 +134,7 @@ resamples of whole fruits \citep[cluster bootstrap;][]{field2007}.
                       & {\scriptsize[$-0.10$, 0.13]} & {\scriptsize[$-0.16$, 0.31]} \\
       \bottomrule
     \end{tabular}
+    \end{adjustbox}
   \end{minipage}
 \end{table}
 
@@ -158,7 +164,7 @@ folds (SVR in 18 of 40 fits, PCR and random forest 7 each, gradient boosting
 the reported numbers, and why Selected can trail most single families.
 
 \begin{table}[t]
-  \caption{Out-of-fold results on the 406 QC-pass files (\bx{}). Selected =
+  \caption{Out-of-fold results on the 406 QC-pass files (\bx{}). Sel.\ = Selected:
   family and configuration chosen by inner CV in each outer fold. Right:
   RMSE within each main variety, from the same predictions, using harmonised
   varieties (week~1 grouped White separately, so White-guava values differ
@@ -167,6 +173,7 @@ the reported numbers, and why Selected can trail most single families.
   \centering
   \small
   \setlength{\tabcolsep}{3pt}
+  \begin{adjustbox}{max width=\linewidth}
   \begin{tabular}{lrrrrrrrrrr}
     \toprule
     & \multicolumn{3}{c}{Guava (pooled)} & \multicolumn{3}{c}{Mango (pooled)}
@@ -176,13 +183,14 @@ the reported numbers, and why Selected can trail most single families.
     \midrule
     Fruit mean               & 2.24 & 1.87 & 0.00 & 5.16 & 4.63 & $-0.01$ & 2.09 & 2.31 & 5.57 & 4.77 \\
     Variety mean             & 1.65 & 1.28 & 0.45 & 2.60 & 2.02 & 0.74 & 1.25 & 1.89 & 2.90 & 2.31 \\
-    PLS, \AW{} (week 1)      & 1.89 & 1.41 & 0.28 & 3.02 & 2.45 & 0.65 & 1.62 & 2.07 & 3.23 & 2.83 \\
+    PLS, \AW{} (wk 1)        & 1.89 & 1.41 & 0.28 & 3.02 & 2.45 & 0.65 & 1.62 & 2.07 & 3.23 & 2.83 \\
     \midrule
-    Selected: spectra only   & 2.18 & 1.61 & 0.05 & 3.20 & 2.51 & 0.61 & 1.91 & 2.36 & 3.61 & 2.79 \\
-    Selected: spectra + var. & 1.72 & 1.24 & 0.40 & 2.74 & 2.16 & 0.72 & 1.32 & 1.99 & 3.08 & 2.40 \\
-    Selected: within-variety & 1.65 & 1.25 & 0.45 & 2.67 & 2.10 & 0.73 & 1.30 & 1.87 & 2.94 & 2.42 \\
+    Sel., spectra only       & 2.18 & 1.61 & 0.05 & 3.20 & 2.51 & 0.61 & 1.91 & 2.36 & 3.61 & 2.79 \\
+    Sel., spectra + var.     & 1.72 & 1.24 & 0.40 & 2.74 & 2.16 & 0.72 & 1.32 & 1.99 & 3.08 & 2.40 \\
+    Sel., within-variety     & 1.65 & 1.25 & 0.45 & 2.67 & 2.10 & 0.73 & 1.30 & 1.87 & 2.94 & 2.42 \\
     \bottomrule
   \end{tabular}
+  \end{adjustbox}
 \end{table}
 
 \begin{figure}[t]
