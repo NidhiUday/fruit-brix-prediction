@@ -17,6 +17,7 @@
 \usepackage{graphicx}
 \usepackage{adjustbox}  % shrinks a table only if it is wider than the column
 \graphicspath{{figures/}}  % figures are found in figures/ or next to this file
+\ifdefined\bibsep\setlength{\bibsep}{1.5pt}\fi  % less space between references
 
 % Footer text on the first page.
 \makeatletter
@@ -119,8 +120,7 @@ resamples of whole fruits \citep[cluster bootstrap;][]{field2007}.
   \begin{minipage}[t]{0.45\linewidth}
     \centering
     \caption{$\Delta$RMSE of the Selected model vs.\ the variety mean
-    (\bx{}), pooled, with 95\% fruit-cluster bootstrap intervals. Below 0
-    would mean better than the baseline.}
+    (\bx{}), pooled, with 95\% fruit-cluster bootstrap intervals.}
     \label{tab:boot}
     \begin{adjustbox}{max width=\linewidth}
     \begin{tabular}{lcc}
@@ -164,11 +164,9 @@ below its outer RMSE: the optimism that nested CV keeps out of the reported
 numbers.
 
 \begin{table}[!tb]
-  \caption{Out-of-fold results on the 406 QC-pass files (\bx{}). Sel.\ = Selected:
-  family and configuration chosen by inner CV in each outer fold. Right:
-  RMSE within each main variety, from the same predictions, using harmonised
-  varieties (week~1 grouped White separately, so White-guava values differ
-  slightly from week~1).}
+  \caption{Out-of-fold results on the 406 QC-pass files (\bx{}). Sel.\ =
+  Selected by inner CV in each outer fold. Right: RMSE within each main
+  variety; White guava includes the three White fruits (separate in week~1).}
   \label{tab:results}
   \centering
   \small
@@ -183,7 +181,6 @@ numbers.
     \midrule
     Fruit mean               & 2.24 & 1.87 & 0.00 & 5.16 & 4.63 & $-0.01$ & 2.09 & 2.31 & 5.57 & 4.77 \\
     Variety mean             & 1.65 & 1.28 & 0.45 & 2.60 & 2.02 & 0.74 & 1.25 & 1.89 & 2.90 & 2.31 \\
-    PLS, \AW{} (wk 1)        & 1.89 & 1.41 & 0.28 & 3.02 & 2.45 & 0.65 & 1.62 & 2.07 & 3.23 & 2.83 \\
     \midrule
     Sel., spectra only       & 2.18 & 1.61 & 0.05 & 3.20 & 2.51 & 0.61 & 1.91 & 2.36 & 3.61 & 2.79 \\
     Sel., spectra + var.     & 1.72 & 1.24 & 0.40 & 2.74 & 2.16 & 0.72 & 1.32 & 1.99 & 3.08 & 2.40 \\
@@ -195,7 +192,7 @@ numbers.
 
 \begin{figure}[!tb]
   \centering
-  \includegraphics[width=0.86\linewidth]{fig3_delta_rmse.pdf}
+  \includegraphics[width=0.82\linewidth]{fig3_delta_rmse.pdf}
   \caption{RMSE difference from the variety-mean baseline for every family
   and the Selected model, per main variety, with 95\% fruit-cluster
   bootstrap intervals. Points left of zero beat the baseline.}
@@ -219,7 +216,7 @@ Neither is removed after the fact; both enter the planned sensitivity checks.
 
 \begin{figure}[!tb]
   \centering
-  \includegraphics[width=0.86\linewidth]{fig4_diagnostics.pdf}
+  \includegraphics[width=0.82\linewidth]{fig4_diagnostics.pdf}
   \caption{Spectra + variety Selected model. (a) Brix relative to the
   variety-mean baseline; within-variety signal would follow the diagonal.
   (b) Residuals by date (device~1 left of each tick, device~2 right; bars:
