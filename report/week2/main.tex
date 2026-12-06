@@ -16,6 +16,7 @@
 \usepackage{xcolor}
 \usepackage{graphicx}
 \usepackage{adjustbox}  % shrinks a table only if it is wider than the column
+\graphicspath{{figures/}}  % figures are found in figures/ or next to this file
 
 % Footer text on the first page.
 \makeatletter
@@ -28,7 +29,7 @@
 \newcommand{\ADW}{\ensuremath{A^{(DW)}}}
 
 \title{Predicting Fruit Brix from Multispectral Readings:\\
-Week 2 Progress Report (30 November -- 6 December 2026)}
+Week 2 Progress Report}
 
 \author{%
   A Nidhi Uday \\
@@ -57,7 +58,7 @@ Week~1 found that PLS on white-referenced absorbance (\AW{}) beats the
 fruit-mean baseline but not the variety-mean baseline. This week asks whether
 another model, feature set or preprocessing changes that, and whether using
 the variety helps. Data (406 files, 197 fruits), QC rules and outer folds are
-unchanged from week~1. Code and all held-out predictions:
+unchanged. Code and predictions:
 \url{https://github.com/NidhiUday/fruit-brix-prediction}.
 
 \section{Model search}
@@ -66,16 +67,16 @@ unchanged from week~1. Code and all held-out predictions:
 ridge, RBF support vector regression (SVR), random forest
 \citep{breiman2001} and gradient boosting \citep{friedman2001}, all in
 scikit-learn \citep{pedregosa2011} (Table~\ref{tab:search}). Each family is
-searched jointly over four feature sets (raw intensity, $\log_{10}$ raw,
-\AW{}, and \ADW{} (eq.~3) without 410\,nm, where it is mostly undefined),
-each with or without SNV \citep{barnes1989}; features are then standardised.
-The 41 missing \ADW{} values are filled with training-fold medians.
+searched jointly over four feature sets (raw, $\log_{10}$ raw, \AW{}, and
+\ADW{} (eq.~3) without 410\,nm, where it is mostly undefined; its 41 missing
+values get training-fold medians), each with or without SNV
+\citep{barnes1989}; features are then standardised.
 
 \textbf{Settings} (reported separately). (i)~\emph{Spectra only}: one model
 per fruit type. (ii)~\emph{Spectra + variety}: the same with one-hot variety
 indicators. (iii)~\emph{Within-variety}: one model per main variety on
-spectra only; Thai guava (5 files, 2 fruits) is too small for its own model
-and gets its training variety mean. White is merged into White guava.
+spectra only; Thai guava (2 fruits) gets its training variety mean. White is
+merged into White guava.
 
 \textbf{Selection and uncertainty.} In each outer training split, a 5-fold
 \texttt{GroupKFold} over the training fruits picks each family's
@@ -149,21 +150,20 @@ Table~\ref{tab:boot}).
 \textbf{Given the variety, nothing reliably beats it.} With variety
 indicators or per-variety models, pooled $\Delta$RMSE ranges from $-0.10$ to
 $+0.30$\,\bx{} across families, and every Selected interval contains zero
-(full metrics in Table~\ref{tab:results}).
+(Table~\ref{tab:results}).
 Only 4 of 126 family-level intervals lie below zero (random forest for White
 guava and guava pooled, $-0.10$ to $-0.17$\,\bx{}; PLS with variety for
 Totapuri, $-0.25$): about the rate expected by chance, and inner CV did not
-pick these models consistently.
+pick them consistently.
 
 \textbf{Selection is unstable and optimistic.} Families differ in inner RMSE
 by only 0.10--0.53\,\bx{} on average, so the chosen family changes between
-folds (SVR in 18 of 40 fits, PCR and random forest 7 each, gradient boosting
-5, others 3), and no preprocessing dominates (\AW{} 17, $\log$ raw 9, raw 8,
-\ADW{} 6; SNV 22). In all eight units the chosen model's inner RMSE is
-0.16--0.51\,\bx{} below its outer RMSE: the optimism nested CV keeps out of
-the reported numbers, and why Selected can trail most single families.
+folds (SVR in 18 of 40 fits, others 1--7) and so does the feature set (\AW{}
+in 17). In all eight units the chosen model's inner RMSE is 0.16--0.51\,\bx{}
+below its outer RMSE: the optimism that nested CV keeps out of the reported
+numbers.
 
-\begin{table}[t]
+\begin{table}[!tb]
   \caption{Out-of-fold results on the 406 QC-pass files (\bx{}). Sel.\ = Selected:
   family and configuration chosen by inner CV in each outer fold. Right:
   RMSE within each main variety, from the same predictions, using harmonised
@@ -193,9 +193,9 @@ the reported numbers, and why Selected can trail most single families.
   \end{adjustbox}
 \end{table}
 
-\begin{figure}[t]
+\begin{figure}[!tb]
   \centering
-  \includegraphics[width=0.95\linewidth]{figures/fig3_delta_rmse.pdf}
+  \includegraphics[width=0.86\linewidth]{fig3_delta_rmse.pdf}
   \caption{RMSE difference from the variety-mean baseline for every family
   and the Selected model, per main variety, with 95\% fruit-cluster
   bootstrap intervals. Points left of zero beat the baseline.}
@@ -205,45 +205,40 @@ the reported numbers, and why Selected can trail most single families.
 \section{Diagnostics}
 
 Figure~\ref{fig:diag} shows the spectra + variety Selected model (fixed in
-advance as the practical setting: the variety is known at scanning). Within
-a variety, predictions correlate only weakly with Brix ($r=0.14$ Red guava,
-0.23 White guava, 0.02 Neelam, 0.21 Totapuri) and stay near the variety
-mean (panel~a). Collection date explains 30\% of Totapuri and 20\% of
-White-guava Brix variance (Totapuri: 18.9\,\bx{} on 1~Aug, 15.9 on 10~Aug),
-and residuals follow it (Totapuri $-1.4$ and $+0.5$\,\bx{}): the model misses
-even batch differences. Date is confounded with device and white reference.
-The largest error, White guava fruit~80 side~1 (14.5\,\bx{}, predicted 3.7),
-is the most extreme of the 290 guava spectra ($z=15.5$ at 860\,nm) yet
-passes both QC rules; PLS, PCR and kernel ridge predict 0.9--7.3\,\bx{} for
-it, the tree ensembles 11.4--13.3. Another large error is the only file left
-from the flagged 10~Sep session (10.1\,\bx{}, predicted 4.9). Neither is
-removed after the fact; both enter the planned sensitivity checks.
+advance: the variety is known at scanning). Within a variety, predictions
+correlate weakly with Brix ($r=0.02$--$0.23$) and stay near the variety mean
+(panel~a). Collection date explains 30\% of Totapuri and 20\% of White-guava
+Brix variance (Totapuri: 18.9\,\bx{} on 1~Aug, 15.9 on 10~Aug), and residuals
+follow it: the model misses even batch differences, though date is
+confounded with device and white reference. The largest error, White guava
+fruit~80 side~1 (14.5\,\bx{}, predicted 3.7), has the most extreme of the 290
+guava spectra ($z=15.5$ at 860\,nm) but passes QC; PLS, PCR and kernel ridge
+predict 0.9--7.3\,\bx{} for it, tree ensembles 11.4--13.3. Another is the only
+file left from the flagged 10~Sep session (10.1\,\bx{}, predicted 4.9).
+Neither is removed after the fact; both enter the planned sensitivity checks.
 
-\begin{figure}[t]
+\begin{figure}[!tb]
   \centering
-  \includegraphics[width=0.95\linewidth]{figures/fig4_diagnostics.pdf}
-  \caption{Spectra + variety Selected model. (a) Measured and predicted
-  Brix, both relative to the variety-mean baseline: within-variety signal
-  would follow the diagonal. (b) Residuals by collection date (device~1 left
-  of each tick, device~2 right; bars are medians of groups with at least 3
-  files).}
+  \includegraphics[width=0.86\linewidth]{fig4_diagnostics.pdf}
+  \caption{Spectra + variety Selected model. (a) Brix relative to the
+  variety-mean baseline; within-variety signal would follow the diagonal.
+  (b) Residuals by date (device~1 left of each tick, device~2 right; bars:
+  medians of groups with $\geq 3$ files).}
   \label{fig:diag}
 \end{figure}
 
 \section{Risks and plan for the mid-term (7--13 December)}
 
-\textbf{Risks.} One dataset and no external test set; date, device and
-white reference are confounded; the outer folds have now been used twice, so
-the Selected procedure stays the headline estimate.
+\textbf{Risks.} One dataset, no external test set; date, device and white
+reference are confounded; the outer folds have been used twice, so the
+Selected estimate stays the headline.
 
-\textbf{Plan.} Test whether the conclusion holds rather than add models.
-(1)~Sensitivity analyses specified before running: drop the 10~Sep device-1
-session; flag spectral outliers with a distance rule fitted on training
-fruits only; include the QC-flagged files. (2)~Leave one collection date out
-within each variety, to measure transfer between sessions. (3)~Repeat the
-nested CV over five new fold seeds to separate fold-split noise from model
-differences, with random forest for White guava as the one hypothesis stated
-in advance. (4)~Mid-term report and presentation.
+\textbf{Plan.} Test whether the conclusion holds rather than add models:
+(1)~sensitivity analyses fixed before running (drop the 10~Sep device-1
+session; an outlier rule fitted on training fruits; include QC-flagged
+files); (2)~leave one collection date out within each variety; (3)~nested CV
+over five new fold seeds, with random forest for White guava as the one
+pre-stated hypothesis; (4)~mid-term report and presentation.
 
 \begin{thebibliography}{7}
 \small
