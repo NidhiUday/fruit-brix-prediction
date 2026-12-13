@@ -149,14 +149,15 @@ def fig_signal(wc: pd.DataFrame, nf: pd.DataFrame) -> None:
     ax1.set_title("(a) Wavelength signal within variety", loc="left")
     ax1.legend(loc="lower left", fontsize=6, ncol=2, handlelength=1.5)
     y = np.arange(len(nf))
-    ax2.barh(y + 0.18, nf["total_sd"], height=0.34, color="#c2c2c2", label="Brix SD within variety")
+    ax2.barh(y + 0.18, nf["total_sd"], height=0.34, color="#c2c2c2", label="Within variety")
     ax2.barh(y - 0.18, nf["within_fruit_sd"], height=0.34, color=[VARIETY_COLORS[v] for v in nf["variety"]],
-             label="SD between sides of a fruit")
+             label="Within fruit")
     ax2.set_yticks(y, nf["variety"])
     ax2.invert_yaxis()
     ax2.set_xlabel("°Bx")
     ax2.set_title("(b) Noise floor", loc="left")
     ax2.grid(axis="y", visible=False)
+    ax2.set_xlim(0, 4.4)  # room for the legend beside the short guava bars
     ax2.legend(loc="upper right", fontsize=5.5, handlelength=1.2)
     fig.tight_layout()
     fig.savefig(FIG_DIR / "fig5_signal.pdf")
