@@ -157,7 +157,7 @@ def fig_signal(wc: pd.DataFrame, nf: pd.DataFrame) -> None:
     ax2.set_xlabel("°Bx")
     ax2.set_title("(b) Noise floor", loc="left")
     ax2.grid(axis="y", visible=False)
-    ax2.legend(loc="lower right", fontsize=5.5, handlelength=1.2)
+    ax2.legend(loc="upper right", fontsize=5.5, handlelength=1.2)
     fig.tight_layout()
     fig.savefig(FIG_DIR / "fig5_signal.pdf")
     fig.savefig(FIG_DIR / "fig5_signal.png", dpi=200)
