@@ -604,7 +604,8 @@ it is small and concentrated in a few channels (410\,nm and the
 likely to find it than flexible ones, which mainly fit fruit-to-fruit and
 session differences.
 
-\textbf{Limitations.} There is one dataset and no external test set; the
+\textbf{Limitations.} There is one dataset and no external test set yet
+(phase~2 data will provide one, Section~\ref{sec:plan}); the
 outer folds have now been used in several analyses, so the Selected
 procedure remains the headline estimate rather than any single family.
 Collection date, device and white reference are confounded, so session
@@ -613,8 +614,16 @@ Indian are too small for per-variety conclusions. The robustness checks in
 Section~\ref{sec:robust} use ridge only.
 
 \section{Plan for the final report (14--26 December)}
+\label{sec:plan}
 
-(1)~Repeat the new-seed and leave-one-date-out checks with the full
+\textbf{Phase~2 data as an external test.} Further datasets will be
+provided in phase~2. The pipeline reads any folder in the same format, and
+the reference-matching rule, the QC rules and the Selected procedure are
+fixed as described here. Models trained on phase~1 can therefore be tested
+on phase~2 fruits without any further tuning: a genuinely external test of
+whether the conclusions above hold for new fruits and sessions.
+
+\textbf{Phase~1 work.} (1)~Repeat the new-seed and leave-one-date-out checks with the full
 Selected procedure, and test the one hypothesis stated in advance in
 week~2 (random forest for White guava). (2)~Sensitivity analyses specified
 before running: drop the 10~Sep device-1 session, add an outlier rule fitted
