@@ -1,0 +1,5 @@
+variety,dates,files,rmse_variety_mean,rmse_ridge,delta_rmse
+Red guava,5,122,1.2732,1.2060,-0.0672
+White guava,6,163,1.9452,2.1325,0.1874
+Neelam,2,54,2.7843,10.0806,7.2964
+Totapuri,4,62,2.5497,3.5120,0.9623
